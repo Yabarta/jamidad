@@ -3,6 +3,7 @@ extends Node2D
 
 @export var tile_size: int = 64
 @export var size_in_cells: Vector2i = Vector2i(18, 12)
+@export var can_push_rows: bool = false
 
 @export_group("Colores")
 @export var background_color: Color = Color(0.14, 0.16, 0.20)
@@ -31,17 +32,16 @@ func _draw() -> void:
 		draw_line(Vector2(0.0, line_y), Vector2(total_size.x, line_y), grid_line_color, 1.0)
 	draw_rect(Rect2(Vector2.ZERO, total_size), border_color, false, 2.0)
 
-
-func try_move(mover: GridObject, direction: Vector2i) -> bool:
+func try_move(mover: GridObject, direction: Vector2i, can_push: bool = true) -> bool:
 	var target: Vector2i = mover.cell + direction
 	if not is_inside(target):
 		return false
 	for other: GridObject in get_objects_at(target):
 		if not _blocks(other, mover):
 			continue
-		if mover.is_soul or not other.is_pushable:
+		if not can_push or mover.is_soul or not other.is_pushable:
 			return false
-		if not try_move(other, direction):
+		if not try_move(other, direction, can_push_rows):
 			return false
 	mover.cell = target
 	mover.slide_to(cell_to_position(target))
