@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://c8oayns8not6y"]
+
+[ext_resource type="Script" uid="uid://tftqvu0p6pfa" path="res://scripts/ghost.gd" id="1_io021"]
+[ext_resource type="Texture2D" uid="uid://krgmlxkgfere" path="res://art/ghost.png" id="2_gp3h6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1gov1"]
+size = Vector2(45.5, 42)
+
+[node name="GhostDog" type="CharacterBody2D" unique_id=1127555837]
+collision_layer = 4
+script = ExtResource("1_io021")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=617320107]
+position = Vector2(5.25, -1)
+shape = SubResource("RectangleShape2D_1gov1")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1878063784]
+modulate = Color(1, 1, 1, 0.5)
+position = Vector2(6, 1)
+texture = ExtResource("2_gp3h6")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=231961409]
