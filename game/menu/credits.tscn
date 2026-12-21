@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://whwi4ugx0jmp"]
+
+[ext_resource type="Script" uid="uid://p5wn5kygj8cp" path="res://scripts/back_to_menu.gd" id="1_2euob"]
+[ext_resource type="Texture2D" uid="uid://c5uu8djqf3b0b" path="res://art/menu/bckMenu.png" id="2_cnsw0"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2euob"]
+bg_color = Color(0, 0, 0, 1)
+
+[node name="Credits" type="Control" unique_id=728926276]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2euob")
+
+[node name="background" type="TextureRect" parent="." unique_id=690452566]
+layout_mode = 0
+offset_right = 1188.0
+offset_bottom = 741.0
+scale = Vector2(0.97, 0.88)
+texture = ExtResource("2_cnsw0")
+
+[node name="instrucciones" type="RichTextLabel" parent="." unique_id=99690936]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 0
+offset_left = 604.0
+offset_top = 213.0
+offset_right = 1006.0
+offset_bottom = 276.0
+theme_override_font_sizes/normal_font_size = 32
+text = "Aquí irán los créditos."
+scroll_active = false
+horizontal_alignment = 1
+
+[node name="buttonContainer" type="VBoxContainer" parent="." unique_id=468263871]
+layout_mode = 0
+offset_left = 637.0
+offset_top = 549.0
+offset_right = 878.0
+offset_bottom = 613.0
+
+[node name="buttonMenu" type="Button" parent="buttonContainer" unique_id=1832033015]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = SubResource("StyleBoxFlat_2euob")
+text = "Menú Principal"
+
+[connection signal="pressed" from="buttonContainer/buttonMenu" to="." method="_on_button_menu_pressed"]

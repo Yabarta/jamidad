@@ -1,0 +1,16 @@
+extends Control
+
+func _on_button_play_pressed() -> void:
+	get_tree().change_scene_to_file("res://game/levels/level1.tscn")
+
+
+func _on_button_how_to_play_pressed() -> void:
+	get_tree().change_scene_to_file("res://game/menu/how_to_play.tscn")
+
+
+func _on_button_credits_pressed() -> void:
+	get_tree().change_scene_to_file("res://game/menu/credits.tscn")
+
+
+func _on_button_exit_pressed() -> void:
+	get_tree().quit()
