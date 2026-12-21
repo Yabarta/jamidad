@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://6hqpowtmribb"]
+
+[ext_resource type="Script" uid="uid://hr5ypl4ydvap" path="res://scripts/grid/board.gd" id="1_fx4sh"]
+[ext_resource type="PackedScene" uid="uid://c67v6sk2jnqkv" path="res://objects/madera.tscn" id="2_nis0n"]
+
+[node name="TestBloques" type="Node2D" unique_id=1614119579]
+
+[node name="Board" type="Node2D" parent="." unique_id=1403729732]
+script = ExtResource("1_fx4sh")
+
+[node name="Madera" parent="Board" unique_id=317317708 instance=ExtResource("2_nis0n")]
+position = Vector2(300, 28)
+
+[node name="Madera2" parent="Board" unique_id=1276646463 instance=ExtResource("2_nis0n")]
+position = Vector2(22, 37)

@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://c67v6sk2jnqkv"]
+
+[ext_resource type="Script" uid="uid://st2t7823hboi" path="res://scripts/grid/grid_object.gd" id="1_aq6ib"]
+
+[node name="Madera" type="Node2D" unique_id=317317708]
+script = ExtResource("1_aq6ib")
+blocks_dog = false
+is_pushable = true
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=352161948]
+offset_right = 64.0
+offset_bottom = 64.0
+color = Color(0.7171988, 0.38251585, 0.20084062, 1)
