@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="FireEffect" format=3 uid="uid://c15csenc4wody"]
+
+[ext_resource type="Texture2D" uid="uid://21kjuptrhiqx" path="res://art/mechanics/Elements/Fueguito.jpeg" id="1_0n55r"]
+[ext_resource type="Script" uid="uid://buvuq7mtvurll" path="res://scripts/elements/fire_effect.gd" id="2_8ouuh"]
+[ext_resource type="Texture2D" uid="uid://bepugd0k2ofus" path="res://art/mechanics/woods/BurntWood.png" id="3_8ouuh"]
+
+[resource]
+script = ExtResource("2_8ouuh")
+display_name = "Fuego"
+color = Color(0.9967591, 0.5644577, 0, 1)
+gift_texture = ExtResource("1_0n55r")
+wood_texture = ExtResource("3_8ouuh")
+metadata/_custom_type_script = "uid://buvuq7mtvurll"

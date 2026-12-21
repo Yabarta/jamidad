@@ -4,6 +4,7 @@ extends Node2D
 @export var blocks_dog: bool = true
 @export var blocks_soul: bool = false
 @export var is_pushable: bool = false
+@export var is_pushable_by_soul: bool = false
 @export var is_soul: bool = false
 @export var move_duration: float = 0.15
 
@@ -22,4 +23,7 @@ func slide_to(target_position: Vector2) -> void:
 	
 
 func on_entered(_mover: GridObject) -> void:
+	pass
+
+func on_bump(_other: GridObject) -> void:
 	pass
