@@ -27,9 +27,6 @@ window/stretch/aspect="expand"
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/dialogue_manager/plugin.cfg")
-
-
-
 theme/custom_font="uid://b0ol0dp16ofem"
 
 [input]

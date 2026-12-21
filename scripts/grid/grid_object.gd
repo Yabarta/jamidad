@@ -4,5 +4,17 @@ extends Node2D
 @export var blocks_dog: bool = true
 @export var blocks_soul: bool = false
 @export var is_pushable: bool = false
+@export var move_duration: float = 0.15
 
 var cell: Vector2i = Vector2i.ZERO
+var board: Board = null
+var _tween: Tween = null
+
+func slide_to(target_position: Vector2) -> void:
+	if _tween != null and _tween.is_running():
+		_tween.kill()
+	if move_duration <= 0.0:
+		position = target_position
+		return
+	_tween = create_tween()
+	_tween.tween_property(self, "position", target_position, move_duration)
