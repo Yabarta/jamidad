@@ -1,13 +1,23 @@
 [gd_scene format=3 uid="uid://clems1bhr3v3l"]
 
-[ext_resource type="Script" uid="uid://naj4ivv7eotb" path="res://scripts/level_1.gd" id="1_ic1hw"]
+[ext_resource type="Script" uid="uid://hr5ypl4ydvap" path="res://scripts/grid/board.gd" id="1_psvgy"]
 [ext_resource type="PackedScene" uid="uid://cseid88r8mx7d" path="res://game/dogEntity.tscn" id="2_uom3c"]
 [ext_resource type="PackedScene" uid="uid://dnhwtfedrmekf" path="res://game/objects/trap.tscn" id="3_trap"]
+[ext_resource type="PackedScene" uid="uid://c67v6sk2jnqkv" path="res://game/objects/madera.tscn" id="4_3y0nw"]
 
 [node name="Level1" type="Node2D" unique_id=1160166967]
-script = ExtResource("1_ic1hw")
 
-[node name="Trap" parent="." unique_id=85332938 instance=ExtResource("3_trap")]
+[node name="Board" type="Node2D" parent="." unique_id=1901754042]
+script = ExtResource("1_psvgy")
+
+[node name="Trap" parent="Board" unique_id=85332938 instance=ExtResource("3_trap")]
 position = Vector2(288, 96)
 
-[node name="dog" parent="." unique_id=1683186150 instance=ExtResource("2_uom3c")]
+[node name="dog" parent="Board" unique_id=1683186150 instance=ExtResource("2_uom3c")]
+position = Vector2(96, 96)
+
+[node name="Madera" parent="Board" unique_id=317317708 instance=ExtResource("4_3y0nw")]
+position = Vector2(160, 224)
+
+[node name="Madera2" parent="Board" unique_id=812634649 instance=ExtResource("4_3y0nw")]
+position = Vector2(416, 96)

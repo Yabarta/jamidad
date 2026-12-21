@@ -1,9 +1,8 @@
-extends Area2D
+class_name Trap
+extends GridObject
 
-func _ready() -> void:
-	body_entered.connect(_on_body_entered)
 
-func _on_body_entered(body: Node2D) -> void:
-	if body.has_method("salir_del_cuerpo"):
-		# Diferido para evitar "Can't change this state while flushing queries".
-		body.call_deferred("salir_del_cuerpo")
+func on_entered(mover: GridObject) -> void:
+	var dog: Dog = mover as Dog
+	if dog != null:
+		dog.salir_del_cuerpo()
