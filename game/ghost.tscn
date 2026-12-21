@@ -9,6 +9,8 @@ size = Vector2(45.5, 42)
 [node name="GhostDog" type="CharacterBody2D" unique_id=1127555837]
 collision_layer = 4
 script = ExtResource("1_io021")
+blocks_dog = false
+is_soul = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=617320107]
 position = Vector2(5.25, -1)

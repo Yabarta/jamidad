@@ -4,10 +4,12 @@
 
 [node name="Madera" type="Node2D" unique_id=317317708]
 script = ExtResource("1_aq6ib")
-blocks_dog = false
 is_pushable = true
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=352161948]
-offset_right = 64.0
-offset_bottom = 64.0
+custom_minimum_size = Vector2(32, 32)
+offset_left = -32.0
+offset_top = -32.0
+offset_right = 32.0
+offset_bottom = 32.0
 color = Color(0.7171988, 0.38251585, 0.20084062, 1)

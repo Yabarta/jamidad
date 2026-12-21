@@ -1,4 +1,4 @@
-extends "res://scripts/grid_mover.gd"
+extends GridMover
 
 const ESCENA_FANTASMA := preload("res://game/ghost.tscn")
 
@@ -15,17 +15,14 @@ func _ready() -> void:
 	camara.make_current()
 
 func salir_del_cuerpo() -> void:
-	if not activo or fantasma != null:
+	if not activo or fantasma != null or board == null:
 		return
 
 	activo = false
 	puede_volver = false
 
 	fantasma = ESCENA_FANTASMA.instantiate()
-	fantasma.tile_size = tile_size
-	fantasma.grid_size = grid_size
-	fantasma.grid_pos = grid_pos
-	get_parent().add_child(fantasma)
+	board.add_object(fantasma, cell)
 	fantasma.get_node("Camera2D").make_current()
 
 func volver_al_cuerpo() -> void:
@@ -33,7 +30,7 @@ func volver_al_cuerpo() -> void:
 		return
 
 	camara.make_current()
-	fantasma.queue_free()
+	board.remove_object(fantasma)
 	fantasma = null
 	puede_volver = false
 	activo = true
