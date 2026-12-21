@@ -5,7 +5,7 @@ const ESCENA_FANTASMA := preload("res://game/ghost.tscn")
 @onready var camara: Camera2D = $Camera2D
 @onready var zona_retorno: Area2D = $ZonaRetorno
 
-var fantasma = null  # instancia de ghost.tscn mientras está fuera del cuerpo
+var fantasma = null 
 var puede_volver: bool = false
 
 func _ready() -> void:
@@ -14,7 +14,6 @@ func _ready() -> void:
 	zona_retorno.body_exited.connect(_on_zona_retorno_body_exited)
 	camara.make_current()
 
-## La llama ObjetoT (Trap) con call_deferred.
 func salir_del_cuerpo() -> void:
 	if not activo or fantasma != null:
 		return
