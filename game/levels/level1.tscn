@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://cseid88r8mx7d" path="res://game/dogEntity.tscn" id="2_uom3c"]
 [ext_resource type="PackedScene" uid="uid://dnhwtfedrmekf" path="res://game/objects/trap.tscn" id="3_trap"]
 [ext_resource type="PackedScene" uid="uid://c67v6sk2jnqkv" path="res://game/objects/madera.tscn" id="4_3y0nw"]
+[ext_resource type="PackedScene" uid="uid://dimb2pp3uttji" path="res://game/objects/next_level.tscn" id="5_blj8w"]
 
 [node name="Level1" type="Node2D" unique_id=1160166967]
 
@@ -21,3 +22,7 @@ position = Vector2(160, 224)
 
 [node name="Madera2" parent="Board" unique_id=812634649 instance=ExtResource("4_3y0nw")]
 position = Vector2(416, 96)
+
+[node name="NextLevel" parent="Board" unique_id=1621385418 instance=ExtResource("5_blj8w")]
+position = Vector2(640, 440)
+target_level = "level2"
