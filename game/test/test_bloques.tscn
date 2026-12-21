@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://6hqpowtmribb"]
 
 [ext_resource type="Script" uid="uid://hr5ypl4ydvap" path="res://scripts/grid/board.gd" id="1_fx4sh"]
-[ext_resource type="PackedScene" uid="uid://c67v6sk2jnqkv" path="res://objects/madera.tscn" id="2_nis0n"]
+[ext_resource type="PackedScene" uid="uid://c67v6sk2jnqkv" path="res://game/objects/madera.tscn" id="2_nis0n"]
 
 [node name="TestBloques" type="Node2D" unique_id=1614119579]
 
