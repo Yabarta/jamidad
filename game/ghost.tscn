@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c8oayns8not6y"]
 
-[ext_resource type="Script" uid="uid://tftqvu0p6pfa" path="res://scripts/ghost.gd" id="1_io021"]
-[ext_resource type="Texture2D" uid="uid://krgmlxkgfere" path="res://art/ghost.png" id="2_gp3h6"]
+[ext_resource type="Script" uid="uid://tftqvu0p6pfa" path="res://scripts/player/ghost.gd" id="1_io021"]
+[ext_resource type="Texture2D" uid="uid://krgmlxkgfere" path="res://art/player/ghost.png" id="2_gp3h6"]
 
 [node name="GhostDog" type="Node2D" unique_id=443525956]
 script = ExtResource("1_io021")
