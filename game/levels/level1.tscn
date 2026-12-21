@@ -2,8 +2,12 @@
 
 [ext_resource type="Script" uid="uid://naj4ivv7eotb" path="res://scripts/level_1.gd" id="1_ic1hw"]
 [ext_resource type="PackedScene" uid="uid://cseid88r8mx7d" path="res://game/dogEntity.tscn" id="2_uom3c"]
+[ext_resource type="PackedScene" uid="uid://dnhwtfedrmekf" path="res://game/objects/trap.tscn" id="3_trap"]
 
 [node name="Level1" type="Node2D" unique_id=1160166967]
 script = ExtResource("1_ic1hw")
+
+[node name="Trap" parent="." unique_id=85332938 instance=ExtResource("3_trap")]
+position = Vector2(288, 96)
 
 [node name="dog" parent="." unique_id=1683186150 instance=ExtResource("2_uom3c")]
