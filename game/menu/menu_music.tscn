@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://6nx7wc3ewpn4"]
+
+[ext_resource type="AudioStream" uid="uid://3bce1xwtmoim" path="res://art/menu/main_menu.wav" id="1_gldk3"]
+
+[node name="MenuMusic" type="AudioStreamPlayer" unique_id=1770640376]
+stream = ExtResource("1_gldk3")
+autoplay = true
