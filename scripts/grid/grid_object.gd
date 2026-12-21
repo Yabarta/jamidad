@@ -19,3 +19,7 @@ func slide_to(target_position: Vector2) -> void:
 		return
 	_tween = create_tween()
 	_tween.tween_property(self, "position", target_position, move_duration)
+	
+
+func on_entered(_mover: GridObject) -> void:
+	pass

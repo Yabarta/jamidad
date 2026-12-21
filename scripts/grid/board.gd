@@ -45,6 +45,9 @@ func try_move(mover: GridObject, direction: Vector2i) -> bool:
 			return false
 	mover.cell = target
 	mover.slide_to(cell_to_position(target))
+	for other: GridObject in get_objects_at(target):
+		if other != mover:
+			other.on_entered(mover)
 	return true
 
 func add_object(grid_object: GridObject, at_cell: Vector2i) -> void:

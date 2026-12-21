@@ -1,17 +1,14 @@
+class_name Dog
 extends GridMover
 
 const ESCENA_FANTASMA := preload("res://game/ghost.tscn")
 
 @onready var camara: Camera2D = $Camera2D
-@onready var zona_retorno: Area2D = $ZonaRetorno
 
-var fantasma = null 
-var puede_volver: bool = false
+var fantasma: GridMover = null
 
 func _ready() -> void:
 	super()
-	zona_retorno.body_entered.connect(_on_zona_retorno_body_entered)
-	zona_retorno.body_exited.connect(_on_zona_retorno_body_exited)
 	camara.make_current()
 
 func salir_del_cuerpo() -> void:
@@ -19,9 +16,7 @@ func salir_del_cuerpo() -> void:
 		return
 
 	activo = false
-	puede_volver = false
-
-	fantasma = ESCENA_FANTASMA.instantiate()
+	fantasma = ESCENA_FANTASMA.instantiate() as GridMover
 	board.add_object(fantasma, cell)
 	fantasma.get_node("Camera2D").make_current()
 
@@ -32,13 +27,8 @@ func volver_al_cuerpo() -> void:
 	camara.make_current()
 	board.remove_object(fantasma)
 	fantasma = null
-	puede_volver = false
 	activo = true
 
-func _on_zona_retorno_body_entered(body: Node2D) -> void:
-	if body == fantasma and puede_volver:
+func on_entered(mover: GridObject) -> void:
+	if mover == fantasma:
 		volver_al_cuerpo()
-
-func _on_zona_retorno_body_exited(body: Node2D) -> void:
-	if body == fantasma:
-		puede_volver = true
