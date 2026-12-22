@@ -37,7 +37,7 @@ func try_move(mover: GridObject, direction: Vector2i, can_push: bool = true) -> 
 	if not is_inside(target):
 		return false
 	for other: GridObject in get_objects_at(target):
-		if not _blocks(other, mover):
+		if not mover.is_blocked_by(other):
 			continue
 		mover.on_bump(other)
 		if not has_object(mover):
@@ -88,12 +88,6 @@ func _can_push(mover: GridObject, other: GridObject) -> bool:
 	if mover.is_soul:
 		return other.is_pushable_by_soul
 	return other.is_pushable
-
-func _blocks(obstacle: GridObject, mover: GridObject) -> bool:
-	if mover.is_soul:
-		return obstacle.blocks_soul
-	return obstacle.blocks_dog
-
 
 func _register(grid_object: GridObject) -> void:
 	grid_object.board = self
