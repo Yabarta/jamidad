@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dimb2pp3uttji"]
 
-[ext_resource type="Texture2D" uid="uid://dox0hifaapguv" path="res://art/board/door.png" id="1_1jelx"]
+[ext_resource type="Texture2D" uid="uid://dox0hifaapguv" path="res://art/mechanics/door.png" id="1_1jelx"]
 [ext_resource type="Script" uid="uid://dd5pexujhx0am" path="res://scripts/objects/next_level.gd" id="1_y1ebm"]
 
 [node name="NextLevel" type="Node2D" unique_id=1621385418]
