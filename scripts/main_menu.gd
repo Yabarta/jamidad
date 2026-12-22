@@ -1,6 +1,12 @@
 extends Control
 
+func _ready() -> void:
+	if not MenuMusic.playing:
+		MenuMusic.play()
+
+
 func _on_button_play_pressed() -> void:
+	MenuMusic.stop()
 	get_tree().change_scene_to_file("res://game/levels/level1.tscn")
 
 
