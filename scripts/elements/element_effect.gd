@@ -7,6 +7,9 @@ extends Resource
 @export var gift_texture: Texture2D
 @export var wood_texture: Texture2D
 
+func on_received(_wood: Wood) -> void:
+	pass
+
 func on_bump(_wood: Wood, _other: GridObject) -> void:
 	pass
 

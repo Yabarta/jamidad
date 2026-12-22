@@ -22,16 +22,6 @@ func slide_to(target_position: Vector2) -> void:
 	_tween.tween_property(self, "position", target_position, move_duration)
 
 
-func is_blocked_by(obstacle: GridObject) -> bool:
-	if is_soul:
-		return obstacle.blocks_soul
-	return obstacle.blocks_dog
-
-
-func can_be_pushed_by(mover: GridObject) -> bool:
-	return is_pushable and not mover.is_soul
-
-
 func on_entered(_mover: GridObject) -> void:
 	pass
 
