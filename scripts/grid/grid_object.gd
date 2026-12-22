@@ -27,3 +27,6 @@ func on_entered(_mover: GridObject) -> void:
 
 func on_bump(_other: GridObject) -> void:
 	pass
+	
+func on_board_changed() -> void:
+	pass

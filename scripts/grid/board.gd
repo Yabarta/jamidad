@@ -3,7 +3,6 @@ extends Node2D
 
 @export var tile_size: int = 64
 @export var size_in_cells: Vector2i = Vector2i(18, 12)
-@export var can_push_rows: bool = false
 
 @export_group("Colores")
 @export var background_color: Color = Color(0.14, 0.16, 0.20)
@@ -46,14 +45,19 @@ func try_move(mover: GridObject, direction: Vector2i, can_push: bool = true) -> 
 			continue
 		if not can_push or not _can_push(mover, other):
 			return false
-		if not try_move(other, direction, can_push_rows):
+		if not try_move(other, direction, false):
 			return false
 	mover.cell = target
 	mover.slide_to(cell_to_position(target))
 	for other: GridObject in get_objects_at(target):
 		if other != mover:
 			other.on_entered(mover)
+	_notify_changed()
 	return true
+
+func _notify_changed() -> void:
+	for grid_object: GridObject in _objects.duplicate():
+		grid_object.on_board_changed()
 
 func add_object(grid_object: GridObject, at_cell: Vector2i) -> void:
 	add_child(grid_object)
@@ -92,7 +96,9 @@ func _can_push(mover: GridObject, other: GridObject) -> bool:
 func _blocks(obstacle: GridObject, mover: GridObject) -> bool:
 	if mover.is_soul:
 		return obstacle.blocks_soul
-	return obstacle.blocks_dog
+	if mover is GridMover:
+		return obstacle.blocks_dog
+	return obstacle.blocks_dog or obstacle.blocks_soul
 
 
 func _register(grid_object: GridObject) -> void:

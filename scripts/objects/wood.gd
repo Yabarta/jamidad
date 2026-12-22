@@ -1,16 +1,15 @@
 class_name Wood
 extends GridObject
-## Bloque de madera. Puede quedarse con el elemento de un regalo.
 
 var element: ElementEffect = null
 
 @onready var _sprite: Sprite2D = %Sprite
 
-
-## Si todavía no tiene ningún elemento.
 func can_receive_element() -> bool:
 	return element == null
 
+func is_charged() -> bool:
+	return element != null and element.gives_power()
 
 func receive_element(new_element: ElementEffect) -> void:
 	element = new_element

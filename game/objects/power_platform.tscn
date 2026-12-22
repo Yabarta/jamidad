@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://byy1dr5rdpxbr"]
+
+[ext_resource type="Script" uid="uid://cu65ao5u8hy63" path="res://scripts/objects/power_platform.gd" id="1_f0rnv"]
+[ext_resource type="Texture2D" uid="uid://g7qk21fhdc6g" path="res://art/mechanics/Platform.png" id="2_pv86s"]
+
+[node name="PowerPlatform" type="Node2D" unique_id=10650625]
+script = ExtResource("1_f0rnv")
+blocks_dog = false
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=944300155]
+unique_name_in_owner = true
+texture = ExtResource("2_pv86s")

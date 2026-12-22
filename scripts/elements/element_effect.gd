@@ -9,3 +9,6 @@ extends Resource
 
 func on_bump(_wood: Wood, _other: GridObject) -> void:
 	pass
+
+func gives_power() -> bool:
+	return false

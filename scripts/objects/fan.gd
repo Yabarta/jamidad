@@ -7,6 +7,11 @@ extends Node2D
 @export var wind_dir: Vector2i = Vector2i.RIGHT
 @export var range_cells: int = 5
 
+var _is_active: bool = true
+var _winds: Array[Wind] = []
+
+@onready var _sprite: AnimatedSprite2D = $AnimatedSprite2D
+
 func _ready() -> void:
 	await get_tree().process_frame
 	board = get_tree().current_scene.find_child("Board", true, false) as Board
@@ -24,7 +29,7 @@ func _ready() -> void:
 	spawn_wind()
 
 func spawn_wind() -> void:
-	if wind_scene == null or board == null:
+	if wind_scene == null or board == null or not _is_active:
 		return
 
 	var current_cell := start_cell
@@ -32,4 +37,23 @@ func spawn_wind() -> void:
 		var wind := wind_scene.instantiate() as Wind
 		wind.push_dir = wind_dir
 		board.add_object(wind, current_cell)
+		_winds.append(wind)
 		current_cell += wind_dir
+
+
+func set_active(active: bool) -> void:
+	if active == _is_active:
+		return
+	_is_active = active
+	if _is_active:
+		_sprite.play()
+		spawn_wind()
+	else:
+		_sprite.stop()
+		_remove_wind()
+
+
+func _remove_wind() -> void:
+	for wind: Wind in _winds:
+		board.remove_object(wind)
+	_winds.clear()
