@@ -4,6 +4,7 @@ extends Node2D
 @export var blocks_dog: bool = true
 @export var blocks_soul: bool = false
 @export var is_pushable: bool = false
+@export var is_pushable_by_soul: bool = false
 @export var is_soul: bool = false
 @export var move_duration: float = 0.15
 
@@ -34,6 +35,8 @@ func can_be_pushed_by(mover: GridObject) -> bool:
 func on_entered(_mover: GridObject) -> void:
 	pass
 
-
-func on_blocked_by(_obstacle: GridObject) -> void:
+func on_bump(_other: GridObject) -> void:
+	pass
+	
+func on_board_changed() -> void:
 	pass

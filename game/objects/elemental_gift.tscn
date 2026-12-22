@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dwa6td3hhjos4"]
+
+[ext_resource type="Script" uid="uid://bpco1porqfb4q" path="res://scripts/objects/elemental_gift.gd" id="1_is4ea"]
+[ext_resource type="Resource" uid="uid://c15csenc4wody" path="res://game/elements/fire.tres" id="2_iyxp5"]
+
+[node name="ElementalGift" type="Node2D" unique_id=2117235392]
+script = ExtResource("1_is4ea")
+element = ExtResource("2_iyxp5")
+blocks_dog = false
+blocks_soul = true
+is_pushable_by_soul = true
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=133549628]
+unique_name_in_owner = true

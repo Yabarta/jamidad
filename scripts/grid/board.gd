@@ -3,7 +3,6 @@ extends Node2D
 
 @export var tile_size: int = 64
 @export var size_in_cells: Vector2i = Vector2i(18, 12)
-@export var can_push_rows: bool = false
 
 @export_group("Colores")
 @export var background_color: Color = Color(0.14, 0.16, 0.20)
@@ -37,25 +36,37 @@ func try_move(mover: GridObject, direction: Vector2i, can_push: bool = true) -> 
 	if not is_inside(target):
 		return false
 	for other: GridObject in get_objects_at(target):
-		if not mover.is_blocked_by(other):
+		if not _blocks(other, mover):
 			continue
-		if not can_push or not other.can_be_pushed_by(mover):
-			mover.on_blocked_by(other)
+		mover.on_bump(other)
+		if not has_object(mover):
+			return true
+		if not has_object(other):
+			continue
+		if not can_push or not _can_push(mover, other):
 			return false
-		if not try_move(other, direction, can_push_rows):
+		if not try_move(other, direction, false):
 			return false
 	mover.cell = target
 	mover.slide_to(cell_to_position(target))
 	for other: GridObject in get_objects_at(target):
 		if other != mover:
 			other.on_entered(mover)
+	_notify_changed()
 	return true
+
+func _notify_changed() -> void:
+	for grid_object: GridObject in _objects.duplicate():
+		grid_object.on_board_changed()
 
 func add_object(grid_object: GridObject, at_cell: Vector2i) -> void:
 	add_child(grid_object)
 	grid_object.position = cell_to_position(at_cell)
 	_register(grid_object)
 
+## Si el objeto sigue en el tablero (no se ha roto ni consumido).
+func has_object(grid_object: GridObject) -> bool:
+	return _objects.has(grid_object)
 
 func remove_object(grid_object: GridObject) -> void:
 	_objects.erase(grid_object)
@@ -76,6 +87,18 @@ func is_inside(cell: Vector2i) -> bool:
 
 func cell_to_position(cell: Vector2i) -> Vector2:
 	return Vector2(cell * tile_size) + Vector2.ONE * (tile_size * 0.5)
+
+func _can_push(mover: GridObject, other: GridObject) -> bool:
+	if mover.is_soul:
+		return other.is_pushable_by_soul
+	return other.is_pushable
+
+func _blocks(obstacle: GridObject, mover: GridObject) -> bool:
+	if mover.is_soul:
+		return obstacle.blocks_soul
+	if mover is GridMover:
+		return obstacle.blocks_dog
+	return obstacle.blocks_dog or obstacle.blocks_soul
 
 
 func _register(grid_object: GridObject) -> void:
