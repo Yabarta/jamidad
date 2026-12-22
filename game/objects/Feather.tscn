@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bbwwarv33chcp"]
+
+[ext_resource type="Texture2D" uid="uid://dkko07r4flvwv" path="res://art/mechanics/feather.png" id="1_0pr4u"]
+[ext_resource type="Script" uid="uid://30x6qn00runw" path="res://scripts/player/feather.gd" id="1_vd4vc"]
+
+[node name="Feather" type="Node2D" unique_id=1877912663]
+script = ExtResource("1_vd4vc")
+consumed_on_use = true
+blocks_dog = false
+blocks_soul = true
+is_pushable = true
+is_soul = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2020714501]
+texture = ExtResource("1_0pr4u")
