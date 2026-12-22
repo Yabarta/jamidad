@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c67v6sk2jnqkv"]
 
-[ext_resource type="Script" uid="uid://st2t7823hboi" path="res://scripts/grid/grid_object.gd" id="1_aq6ib"]
+[ext_resource type="Script" uid="uid://b3mb6l75r21n7" path="res://scripts/objects/block.gd" id="1_aq6ib"]
 
 [node name="Madera" type="Node2D" unique_id=317317708]
 script = ExtResource("1_aq6ib")

@@ -37,9 +37,10 @@ func try_move(mover: GridObject, direction: Vector2i, can_push: bool = true) -> 
 	if not is_inside(target):
 		return false
 	for other: GridObject in get_objects_at(target):
-		if not _blocks(other, mover):
+		if not mover.is_blocked_by(other):
 			continue
-		if not can_push or mover.is_soul or not other.is_pushable:
+		if not can_push or not other.can_be_pushed_by(mover):
+			mover.on_blocked_by(other)
 			return false
 		if not try_move(other, direction, can_push_rows):
 			return false
@@ -75,12 +76,6 @@ func is_inside(cell: Vector2i) -> bool:
 
 func cell_to_position(cell: Vector2i) -> Vector2:
 	return Vector2(cell * tile_size) + Vector2.ONE * (tile_size * 0.5)
-
-
-func _blocks(obstacle: GridObject, mover: GridObject) -> bool:
-	if mover.is_soul:
-		return obstacle.blocks_soul
-	return obstacle.blocks_dog
 
 
 func _register(grid_object: GridObject) -> void:
