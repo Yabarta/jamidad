@@ -12,6 +12,6 @@ func start_floating() -> void:
 		return
 	is_floating = true
 	blocks_dog = false
-	# Se dibuja por encima de lo que pase por debajo.
+
 	z_index = 1
 	create_tween().tween_property(self, "modulate:a", FLOATING_ALPHA, FLOATING_FADE)
