@@ -24,5 +24,5 @@ position = Vector2(160, 224)
 position = Vector2(416, 96)
 
 [node name="NextLevel" parent="Board" unique_id=1621385418 instance=ExtResource("5_blj8w")]
-position = Vector2(640, 440)
+position = Vector2(295, 255)
 target_level = "level2"

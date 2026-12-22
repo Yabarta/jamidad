@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dox0hifaapguv"
-path="res://.godot/imported/door.png-3088c2f3ce6c7aa9d3b0fac724a5ad08.ctex"
+uid="uid://srsvetehqk07"
+path="res://.godot/imported/wind.png-bc4defd97af7b961b4d01232995dbed5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/board/door.png"
-dest_files=["res://.godot/imported/door.png-3088c2f3ce6c7aa9d3b0fac724a5ad08.ctex"]
+source_file="res://art/mechanics/wind.png"
+dest_files=["res://.godot/imported/wind.png-bc4defd97af7b961b4d01232995dbed5.ctex"]
 
 [params]
 
