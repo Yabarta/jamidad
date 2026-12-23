@@ -5,7 +5,6 @@
 [ext_resource type="PackedScene" uid="uid://dnhwtfedrmekf" path="res://game/objects/trap.tscn" id="3_trap"]
 [ext_resource type="PackedScene" uid="uid://c67v6sk2jnqkv" path="res://game/objects/madera.tscn" id="4_3y0nw"]
 [ext_resource type="PackedScene" uid="uid://dimb2pp3uttji" path="res://game/objects/next_level.tscn" id="5_blj8w"]
-[ext_resource type="PackedScene" uid="uid://bbwwarv33chcp" path="res://game/objects/Feather.tscn" id="6_fthr1"]
 
 [node name="Level1" type="Node2D" unique_id=1160166967]
 
@@ -27,6 +26,3 @@ position = Vector2(416, 96)
 [node name="NextLevel" parent="Board" unique_id=1621385418 instance=ExtResource("5_blj8w")]
 position = Vector2(295, 255)
 target_level = "level2"
-
-[node name="Feather" parent="Board" unique_id=1877912663 instance=ExtResource("6_fthr1")]
-position = Vector2(416, 224)

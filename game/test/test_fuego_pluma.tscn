@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://b04xlhhmk47s1"]
+
+[ext_resource type="Script" uid="uid://hr5ypl4ydvap" path="res://scripts/grid/board.gd" id="1_q6bl8"]
+[ext_resource type="PackedScene" uid="uid://dwa6td3hhjos4" path="res://game/objects/elemental_gift.tscn" id="2_gativ"]
+[ext_resource type="Resource" uid="uid://cnj76pfjvufw1" path="res://game/elements/feather.tres" id="3_1o834"]
+[ext_resource type="PackedScene" uid="uid://c67v6sk2jnqkv" path="res://game/objects/madera.tscn" id="4_ccvrr"]
+[ext_resource type="Resource" uid="uid://buemjnusashhf" path="res://game/elements/electricity.tres" id="5_0u1ie"]
+[ext_resource type="PackedScene" uid="uid://dnhwtfedrmekf" path="res://game/objects/trap.tscn" id="6_blf65"]
+[ext_resource type="PackedScene" uid="uid://cseid88r8mx7d" path="res://game/dogEntity.tscn" id="7_vfx7g"]
+
+[node name="TestFuegoPluma" type="Node2D" unique_id=1638481270]
+
+[node name="Board" type="Node2D" parent="." unique_id=1707279516]
+script = ExtResource("1_q6bl8")
+metadata/_custom_type_script = "uid://hr5ypl4ydvap"
+
+[node name="FeatherGift" parent="Board" unique_id=2117235392 instance=ExtResource("2_gativ")]
+position = Vector2(400, 600)
+element = ExtResource("3_1o834")
+
+[node name="Madera" parent="Board" unique_id=317317708 instance=ExtResource("4_ccvrr")]
+position = Vector2(300, 300)
+
+[node name="Madera2" parent="Board" unique_id=367049579 instance=ExtResource("4_ccvrr")]
+position = Vector2(200, 200)
+
+[node name="Madera3" parent="Board" unique_id=481207705 instance=ExtResource("4_ccvrr")]
+position = Vector2(500, 200)
+
+[node name="FireGift" parent="Board" unique_id=403458981 instance=ExtResource("2_gativ")]
+position = Vector2(600, 600)
+
+[node name="ElectricityGift" parent="Board" unique_id=1790541318 instance=ExtResource("2_gativ")]
+position = Vector2(700, 200)
+element = ExtResource("5_0u1ie")
+
+[node name="Trap" parent="Board" unique_id=61249438 instance=ExtResource("6_blf65")]
+
+[node name="Dog" parent="Board" unique_id=484690976 instance=ExtResource("7_vfx7g")]
