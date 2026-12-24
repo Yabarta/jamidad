@@ -1,33 +1,40 @@
 class_name Dog
-extends GridMover
+extends AnimatedGridMover
 
 const ESCENA_FANTASMA := preload("res://game/ghost.tscn")
 
-@onready var camara: Camera2D = $Camera2D
-
-var fantasma: GridMover = null
-
-func _ready() -> void:
-	super()
-	camara.make_current()
+var fantasma: AnimatedGridMover = null
 
 func salir_del_cuerpo() -> void:
 	if not activo or fantasma != null or board == null:
 		return
-
 	activo = false
-	fantasma = ESCENA_FANTASMA.instantiate() as GridMover
+	_poner_en_reposo(facing)
+
+	var nuevo_fantasma := ESCENA_FANTASMA.instantiate() as AnimatedGridMover
+	nuevo_fantasma.facing = facing
+	fantasma = nuevo_fantasma
 	board.add_object(fantasma, cell)
-	fantasma.get_node("Camera2D").make_current()
+	fantasma.sincronizar_facing(facing)
+	fantasma.activo = true
+	fantasma._step_timer = fantasma.step_cooldown
 
 func volver_al_cuerpo() -> void:
 	if fantasma == null:
 		return
-
-	camara.make_current()
-	board.remove_object(fantasma)
+	var soul := fantasma
 	fantasma = null
+	if soul._tween != null and soul._tween.is_running():
+		soul._tween.kill()
+	if board != null:
+		board.remove_object(soul)
+	else:
+		soul.queue_free()
+
 	activo = true
+	_step_timer = step_cooldown
+	_reiniciar_input()
+	sincronizar_facing(facing)
 
 func on_entered(mover: GridObject) -> void:
 	if mover == fantasma:

@@ -1,7 +1,6 @@
 class_name GridMover
 extends GridObject
 
-@export var dash_delay: float = 0.2
 @export var hold_delay: float = 0.2
 @export var step_cooldown: float = 0.3
 
@@ -15,6 +14,18 @@ var _buffered_dir: Vector2i = Vector2i.ZERO
 var _step_timer: float = 0.0
 var _repeat_timer: float = 0.0
 
+func _pre_move(_dir: Vector2i) -> void:
+	pass
+
+func _on_move_started(_dir: Vector2i) -> void:
+	pass
+
+func _on_move_ended() -> void:
+	pass
+
+func _on_move_blocked(_dir: Vector2i) -> void:
+	pass
+
 func _ready() -> void:
 	_reiniciar_input()
 
@@ -26,10 +37,9 @@ func _process(delta: float) -> void:
 		_step_timer -= delta
 
 	var dir := _get_input_dir()
-
 	if dir != _held_dir:
 		_held_dir = dir
-		_repeat_timer = dash_delay
+		_repeat_timer = hold_delay
 		if dir != Vector2i.ZERO:
 			if _step_timer > 0.0:
 				_buffered_dir = dir
@@ -59,10 +69,14 @@ func _get_input_dir() -> Vector2i:
 func _try_move(dir: Vector2i) -> void:
 	if _step_timer > 0.0 or board == null:
 		return
+	_pre_move(dir)
 	if board.try_move(self, dir):
 		_step_timer = step_cooldown
+		_on_move_started(dir)
+	else:
+		_on_move_blocked(dir)
 
 func _reiniciar_input() -> void:
 	_held_dir = _get_input_dir()
 	_buffered_dir = Vector2i.ZERO
-	_repeat_timer = dash_delay
+	_repeat_timer = hold_delay
