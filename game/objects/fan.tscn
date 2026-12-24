@@ -4,22 +4,22 @@
 [ext_resource type="Texture2D" uid="uid://evwvoesldbo8" path="res://art/mechanics/fan.png" id="1_lkryx"]
 [ext_resource type="PackedScene" uid="uid://crm71xuhs6lxc" path="res://game/objects/wind.tscn" id="2_irbyu"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_x1xu6"]
-atlas = ExtResource("1_lkryx")
-region = Rect2(0, 0, 64, 64)
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_01s3l"]
 atlas = ExtResource("1_lkryx")
-region = Rect2(0, 64, 64, 64)
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_irbyu"]
+atlas = ExtResource("1_lkryx")
+region = Rect2(0, 48, 48, 48)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_2awhe"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_x1xu6")
+"texture": SubResource("AtlasTexture_01s3l")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_01s3l")
+"texture": SubResource("AtlasTexture_irbyu")
 }],
 "loop": 1,
 "name": &"default",

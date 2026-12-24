@@ -1,12 +1,14 @@
 extends Control
 
 func _ready() -> void:
+	get_tree().root.content_scale_size = Vector2i(1100, 640)
 	if not MenuMusic.playing:
 		MenuMusic.play()
 
 
 func _on_button_play_pressed() -> void:
 	MenuMusic.stop()
+	get_tree().root.content_scale_size = Vector2i(672, 384)
 	get_tree().change_scene_to_file("res://game/levels/level1.tscn")
 
 

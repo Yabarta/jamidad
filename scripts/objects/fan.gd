@@ -24,7 +24,7 @@ func _ready() -> void:
 	
 	if board != null:
 		var fan_cell := start_cell - wind_dir
-		global_position = board.to_global(Vector2(fan_cell) * 64.0 + Vector2(32.0, 32.0))
+		global_position = board.to_global(Vector2(fan_cell) * 48.0 + Vector2(24.0, 24.0))
 				
 	spawn_wind()
 

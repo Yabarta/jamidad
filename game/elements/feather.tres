@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="FeatherEffect" format=3 uid="uid://cnj76pfjvufw1"]
 
-[ext_resource type="Texture2D" uid="uid://cdvdsaxmstajs" path="res://art/mechanics/Elements/Feather.jpeg" id="1_74nwk"]
+[ext_resource type="Texture2D" uid="uid://bc3vh4l2fmo4e" path="res://art/mechanics/Elements/Feather.png" id="1_74nwk"]
 [ext_resource type="Script" uid="uid://c1yhsr850u8wi" path="res://scripts/elements/feather_effect.gd" id="1_ult0k"]
 [ext_resource type="Texture2D" uid="uid://dyw7n3goc24x4" path="res://art/mechanics/woods/FloatingWood.png" id="3_aq166"]
 

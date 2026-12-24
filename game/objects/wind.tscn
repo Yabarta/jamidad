@@ -3,30 +3,30 @@
 [ext_resource type="Texture2D" uid="uid://srsvetehqk07" path="res://art/mechanics/wind.png" id="1_r73dh"]
 [ext_resource type="Script" uid="uid://bxwdvx1451miw" path="res://scripts/objects/wind.gd" id="1_xg16k"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_vcos0"]
-atlas = ExtResource("1_r73dh")
-region = Rect2(0, 64, 64, 64)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_0e8pk"]
-atlas = ExtResource("1_r73dh")
-region = Rect2(64, 64, 64, 64)
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_xg16k"]
 atlas = ExtResource("1_r73dh")
-region = Rect2(0, 0, 64, 64)
+region = Rect2(0, 48, 48, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_lig3v"]
 atlas = ExtResource("1_r73dh")
-region = Rect2(64, 0, 64, 64)
+region = Rect2(48, 48, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vcos0"]
+atlas = ExtResource("1_r73dh")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0e8pk"]
+atlas = ExtResource("1_r73dh")
+region = Rect2(48, 0, 48, 48)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_rceta"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_vcos0")
+"texture": SubResource("AtlasTexture_xg16k")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_0e8pk")
+"texture": SubResource("AtlasTexture_lig3v")
 }],
 "loop": 1,
 "name": &"horizontal",
@@ -34,10 +34,10 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_xg16k")
+"texture": SubResource("AtlasTexture_vcos0")
 }, {
 "duration": 1.0,
-"texture": SubResource("AtlasTexture_lig3v")
+"texture": SubResource("AtlasTexture_0e8pk")
 }],
 "loop": 1,
 "name": &"vertical",
@@ -50,5 +50,5 @@ blocks_dog = false
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=807279224]
 sprite_frames = SubResource("SpriteFrames_rceta")
-animation = &"vertical"
+animation = &"horizontal"
 autoplay = "vertical"

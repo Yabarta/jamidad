@@ -1,7 +1,7 @@
 [gd_resource type="Resource" script_class="ElectricityEffect" format=3 uid="uid://buemjnusashhf"]
 
 [ext_resource type="Script" uid="uid://c8ipfp3gk6lcj" path="res://scripts/elements/electricity_effect.gd" id="1_0f8p7"]
-[ext_resource type="Texture2D" uid="uid://38xw5xynxmml" path="res://art/mechanics/Elements/Lightning.jpeg" id="1_1ru5k"]
+[ext_resource type="Texture2D" uid="uid://b7lm847q62j5y" path="res://art/mechanics/Elements/Lightning.png" id="1_1ru5k"]
 [ext_resource type="Texture2D" uid="uid://bo6uxob6f2pvf" path="res://art/mechanics/woods/ElectrifiedWood.png" id="3_gvuge"]
 
 [resource]
