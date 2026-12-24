@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://b6rrufgfsmh6r"]
+
+[ext_resource type="Script" uid="uid://st2t7823hboi" path="res://scripts/grid/grid_object.gd" id="1_8fy0u"]
+
+[node name="Obstaculo" type="Node2D" unique_id=1077704398]
+script = ExtResource("1_8fy0u")
+metadata/_custom_type_script = "uid://st2t7823hboi"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=108539337]
