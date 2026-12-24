@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://dnhwtfedrmekf"]
 
 [ext_resource type="Script" uid="uid://bmpoglp83b5gm" path="res://scripts/objects/trap.gd" id="1_trapg"]
-[ext_resource type="Texture2D" uid="uid://d22u4yiehgjim" path="res://art/mechanics/trap.png" id="2_trapt"]
+[ext_resource type="Texture2D" uid="uid://coa2wd5eihbsm" path="res://art/mechanics/trap.png" id="2_trapt"]
 
 [node name="Trap" type="Node2D" unique_id=61249438]
 script = ExtResource("1_trapg")
 blocks_dog = false
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1590284736]
+[node name="Sprite" type="Sprite2D" parent="." unique_id=1590284736]
 texture = ExtResource("2_trapt")

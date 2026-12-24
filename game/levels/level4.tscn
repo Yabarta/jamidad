@@ -12,7 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://byy1dr5rdpxbr" path="res://game/objects/power_platform.tscn" id="10_2p67u"]
 [ext_resource type="PackedScene" uid="uid://b6rrufgfsmh6r" path="res://game/objects/obstacule.tscn" id="11_s7ov6"]
 
-[node name="Level3" type="Node2D" unique_id=1160166967]
+[node name="Level4" type="Node2D" unique_id=1160166967]
 
 [node name="Board" type="Node2D" parent="." unique_id=1901754042]
 script = ExtResource("1_jypa1")
