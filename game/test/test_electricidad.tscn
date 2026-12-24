@@ -33,7 +33,7 @@ position = Vector2(500, 200)
 position = Vector2(600, 600)
 
 [node name="ElectricityGift" parent="Board" unique_id=1790541318 instance=ExtResource("2_dbbac")]
-position = Vector2(700, 200)
+position = Vector2(206, 88)
 element = ExtResource("5_u7us3")
 
 [node name="Trap" parent="Board" unique_id=61249438 instance=ExtResource("6_8fmun")]

@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://dnhwtfedrmekf" path="res://game/objects/trap.tscn" id="3_trap"]
 [ext_resource type="PackedScene" uid="uid://c67v6sk2jnqkv" path="res://game/objects/madera.tscn" id="4_3y0nw"]
 [ext_resource type="PackedScene" uid="uid://dimb2pp3uttji" path="res://game/objects/next_level.tscn" id="5_blj8w"]
+[ext_resource type="PackedScene" uid="uid://b6rrufgfsmh6r" path="res://game/objects/obstacule.tscn" id="6_01suh"]
 
 [node name="Level1" type="Node2D" unique_id=1160166967]
 
@@ -12,10 +13,10 @@
 script = ExtResource("1_psvgy")
 
 [node name="Trap" parent="Board" unique_id=85332938 instance=ExtResource("3_trap")]
-position = Vector2(288, 96)
+position = Vector2(249, 93)
 
 [node name="dog" parent="Board" unique_id=1683186150 instance=ExtResource("2_uom3c")]
-position = Vector2(96, 96)
+position = Vector2(55, 156)
 
 [node name="Madera" parent="Board" unique_id=317317708 instance=ExtResource("4_3y0nw")]
 position = Vector2(160, 224)
@@ -26,3 +27,6 @@ position = Vector2(416, 96)
 [node name="NextLevel" parent="Board" unique_id=1621385418 instance=ExtResource("5_blj8w")]
 position = Vector2(295, 255)
 target_level = "level2"
+
+[node name="Obstaculo" parent="Board" unique_id=1077704398 instance=ExtResource("6_01suh")]
+position = Vector2(163, 85)
