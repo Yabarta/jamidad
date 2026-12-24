@@ -9,7 +9,7 @@ func _ready() -> void:
 func _on_button_play_pressed() -> void:
 	MenuMusic.stop()
 	get_tree().root.content_scale_size = Vector2i(672, 384)
-	get_tree().change_scene_to_file("res://game/levels/level3.tscn")
+	get_tree().change_scene_to_file("res://game/levels/level6.tscn")
 
 
 func _on_button_how_to_play_pressed() -> void:
