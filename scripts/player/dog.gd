@@ -32,7 +32,6 @@ func volver_al_cuerpo() -> void:
 	soul.activo = false
 	board.release_object(soul)
 	await soul.wait_until_still()
-	await soul.wait_until_still()
 	var fade: Tween = soul.create_tween()
 	fade.tween_property(soul, "modulate:a", 0.0, FADE_TIME)
 	await fade.finished
