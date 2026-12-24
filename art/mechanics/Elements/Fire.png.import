@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dkko07r4flvwv"
-path="res://.godot/imported/feather.png-386c9d110d3a8aeb3c3c77cd93562026.ctex"
+uid="uid://dlsh702s27quv"
+path="res://.godot/imported/Fire.png-6dda1aee30f1e77360f1d79c917d6936.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/mechanics/feather.png"
-dest_files=["res://.godot/imported/feather.png-386c9d110d3a8aeb3c3c77cd93562026.ctex"]
+source_file="res://art/mechanics/Elements/Fire.png"
+dest_files=["res://.godot/imported/Fire.png-6dda1aee30f1e77360f1d79c917d6936.ctex"]
 
 [params]
 

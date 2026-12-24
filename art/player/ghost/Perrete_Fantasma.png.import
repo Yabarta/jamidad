@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://21kjuptrhiqx"
-path="res://.godot/imported/Fueguito.jpeg-95a8ec2fc917ff3b90fbe9dec9dd906a.ctex"
+uid="uid://6vfxmpx8a31v"
+path="res://.godot/imported/Perrete_Fantasma.png-db418ea539c2772722b86c132235a382.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/mechanics/Elements/Fueguito.jpeg"
-dest_files=["res://.godot/imported/Fueguito.jpeg-95a8ec2fc917ff3b90fbe9dec9dd906a.ctex"]
+source_file="res://art/player/ghost/Perrete_Fantasma.png"
+dest_files=["res://.godot/imported/Perrete_Fantasma.png-db418ea539c2772722b86c132235a382.ctex"]
 
 [params]
 

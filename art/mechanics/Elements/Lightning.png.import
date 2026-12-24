@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://38xw5xynxmml"
-path="res://.godot/imported/Lightning.jpeg-e33e32186c1c2305f01d6b9df6ee1376.ctex"
+uid="uid://b7lm847q62j5y"
+path="res://.godot/imported/Lightning.png-eeb41cda963f63f1c471b77af74e1e94.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/mechanics/Elements/Lightning.jpeg"
-dest_files=["res://.godot/imported/Lightning.jpeg-e33e32186c1c2305f01d6b9df6ee1376.ctex"]
+source_file="res://art/mechanics/Elements/Lightning.png"
+dest_files=["res://.godot/imported/Lightning.png-eeb41cda963f63f1c471b77af74e1e94.ctex"]
 
 [params]
 

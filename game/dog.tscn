@@ -18,7 +18,7 @@
 [ext_resource type="Texture2D" uid="uid://bfcadlnwe6ld" path="res://art/player/dog/Perrete_Walk_Arriba_3.PNG" id="15_fwdgw"]
 [ext_resource type="Texture2D" uid="uid://dg2juf3mk73s1" path="res://art/player/dog/Perrete_Walk_Arriba_4.PNG" id="16_sfkl5"]
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_rdx3u"]
+[sub_resource type="SpriteFrames" id="SpriteFrames_q0inw"]
 animations = [{
 "frames": [{
 "duration": 1.0,
@@ -110,7 +110,6 @@ script = ExtResource("1_k7e6y")
 step_cooldown = 0.35
 move_duration = 0.4
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1929294690]
-position = Vector2(7.1525574e-07, 6.556511e-07)
-sprite_frames = SubResource("SpriteFrames_rdx3u")
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1016120048]
+sprite_frames = SubResource("SpriteFrames_q0inw")
 animation = &"idle_right"
