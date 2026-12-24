@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://hr5ypl4ydvap" path="res://scripts/grid/board.gd" id="1_vpbgf"]
 [ext_resource type="PackedScene" uid="uid://dnhwtfedrmekf" path="res://game/objects/trap.tscn" id="2_d57i8"]
-[ext_resource type="PackedScene" uid="uid://cseid88r8mx7d" path="res://game/dogEntity.tscn" id="3_jcd7h"]
+[ext_resource type="PackedScene" uid="uid://cseid88r8mx7d" path="res://game/dog.tscn" id="3_jcd7h"]
 [ext_resource type="PackedScene" uid="uid://c67v6sk2jnqkv" path="res://game/objects/madera.tscn" id="4_6j5gc"]
 [ext_resource type="PackedScene" uid="uid://du00k52o1qu07" path="res://game/objects/fan.tscn" id="5_d57i8"]
 

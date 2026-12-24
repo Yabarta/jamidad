@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dw1afh7s2ghb4"
-path="res://.godot/imported/dogo.png-d37a7d15ab3b29d0bd1921dbcc2070f3.ctex"
+uid="uid://bfsva4iji0tgw"
+path="res://.godot/imported/Perrete_Idle_2.png-71446143b0f57a821d43b2c17be8383f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/player/dogo.png"
-dest_files=["res://.godot/imported/dogo.png-d37a7d15ab3b29d0bd1921dbcc2070f3.ctex"]
+source_file="res://art/player/dog/Perrete_Idle_2.png"
+dest_files=["res://.godot/imported/Perrete_Idle_2.png-71446143b0f57a821d43b2c17be8383f.ctex"]
 
 [params]
 

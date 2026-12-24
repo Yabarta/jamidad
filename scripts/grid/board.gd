@@ -1,11 +1,11 @@
 class_name Board
 extends Node2D
 
-@export var tile_size: int = 64
-@export var size_in_cells: Vector2i = Vector2i(18, 12)
+@export var tile_size: int = 48
+@export var size_in_cells: Vector2i = Vector2i(14, 8)
 
 @export_group("Colores")
-@export var background_color: Color = Color(0.14, 0.16, 0.20)
+@export var background_color: Color = Color(0.0, 0.0, 0.0, 0.0)
 @export var grid_line_color: Color = Color(1.0, 1.0, 1.0, 0.08)
 @export var border_color: Color = Color(0.85, 0.9, 1.0, 0.45)
 

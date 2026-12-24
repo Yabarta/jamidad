@@ -1,16 +1,117 @@
 [gd_scene format=3 uid="uid://c8oayns8not6y"]
 
 [ext_resource type="Script" uid="uid://tftqvu0p6pfa" path="res://scripts/player/ghost.gd" id="1_io021"]
-[ext_resource type="Texture2D" uid="uid://krgmlxkgfere" path="res://art/player/ghost.png" id="2_gp3h6"]
+[ext_resource type="Texture2D" uid="uid://btfflowvg3vj0" path="res://art/player/dog/Perrete_Walk_Abajo_1.PNG" id="2_m6107"]
+[ext_resource type="Texture2D" uid="uid://yw31l00l6yik" path="res://art/player/dog/Perrete_Walk_Abajo_2.PNG" id="3_jdv8i"]
+[ext_resource type="Texture2D" uid="uid://b0sk7r17kyg4j" path="res://art/player/dog/Perrete_Walk_Abajo_3.PNG" id="4_t5ee4"]
+[ext_resource type="Texture2D" uid="uid://dqpbdwqifwfw7" path="res://art/player/dog/Perrete_Walk_Abajo_4.PNG" id="5_ingtj"]
+[ext_resource type="Texture2D" uid="uid://bfsva4iji0tgw" path="res://art/player/dog/Perrete_Idle_2.png" id="6_2r8jd"]
+[ext_resource type="Texture2D" uid="uid://cpixshp7vx27x" path="res://art/player/dog/Perrete_Idle_1.PNG" id="7_dgr2d"]
+[ext_resource type="Texture2D" uid="uid://cwlv0ec567om4" path="res://art/player/dog/Perrete_Walk_Left_2.png" id="8_8iqrf"]
+[ext_resource type="Texture2D" uid="uid://do6ia7scwx315" path="res://art/player/dog/Perrete_Walk_Left_1.png" id="9_qpfho"]
+[ext_resource type="Texture2D" uid="uid://brpr3fodkifex" path="res://art/player/dog/Perrete_Walk_Left_3.png" id="10_plymj"]
+[ext_resource type="Texture2D" uid="uid://t7n0yqraa35w" path="res://art/player/dog/Perrete_Walk_2.PNG" id="11_5e3wg"]
+[ext_resource type="Texture2D" uid="uid://dv16cok73xhma" path="res://art/player/dog/Perrete_Walk_1.PNG" id="12_s6p3s"]
+[ext_resource type="Texture2D" uid="uid://c4x8krftb1y0i" path="res://art/player/dog/Perrete_Walk_3.PNG" id="13_bqlkx"]
+[ext_resource type="Texture2D" uid="uid://bl70mocsmg3wx" path="res://art/player/dog/Perrete_Walk_Arriba_1.PNG" id="14_p7ers"]
+[ext_resource type="Texture2D" uid="uid://ug3fgwc18ogs" path="res://art/player/dog/Perrete_Walk_Arriba_2.PNG" id="15_hycuv"]
+[ext_resource type="Texture2D" uid="uid://bfcadlnwe6ld" path="res://art/player/dog/Perrete_Walk_Arriba_3.PNG" id="16_s1qjq"]
+[ext_resource type="Texture2D" uid="uid://dg2juf3mk73s1" path="res://art/player/dog/Perrete_Walk_Arriba_4.PNG" id="17_6r0md"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rdx3u"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_m6107")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_jdv8i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_t5ee4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ingtj")
+}],
+"loop": 1,
+"name": &"down",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_2r8jd")
+}],
+"loop": 1,
+"name": &"idle_left",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_dgr2d")
+}],
+"loop": 1,
+"name": &"idle_right",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_8iqrf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_qpfho")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_8iqrf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_plymj")
+}],
+"loop": 1,
+"name": &"left",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_5e3wg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_s6p3s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_5e3wg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_bqlkx")
+}],
+"loop": 1,
+"name": &"right",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_p7ers")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_hycuv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_s1qjq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_6r0md")
+}],
+"loop": 1,
+"name": &"up",
+"speed": 8.0
+}]
 
 [node name="GhostDog" type="Node2D" unique_id=443525956]
 script = ExtResource("1_io021")
+step_cooldown = 0.35
 blocks_dog = false
 is_soul = true
+move_duration = 0.4
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1878063784]
-modulate = Color(1, 1, 1, 0.5)
-position = Vector2(6, 1)
-texture = ExtResource("2_gp3h6")
-
-[node name="Camera2D" type="Camera2D" parent="." unique_id=231961409]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=466236339]
+sprite_frames = SubResource("SpriteFrames_rdx3u")
+animation = &"idle_right"

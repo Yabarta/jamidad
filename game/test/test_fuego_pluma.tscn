@@ -6,7 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://c67v6sk2jnqkv" path="res://game/objects/madera.tscn" id="4_ccvrr"]
 [ext_resource type="Resource" uid="uid://buemjnusashhf" path="res://game/elements/electricity.tres" id="5_0u1ie"]
 [ext_resource type="PackedScene" uid="uid://dnhwtfedrmekf" path="res://game/objects/trap.tscn" id="6_blf65"]
-[ext_resource type="PackedScene" uid="uid://cseid88r8mx7d" path="res://game/dogEntity.tscn" id="7_vfx7g"]
+[ext_resource type="PackedScene" uid="uid://cseid88r8mx7d" path="res://game/dog.tscn" id="7_vfx7g"]
 
 [node name="TestFuegoPluma" type="Node2D" unique_id=1638481270]
 
