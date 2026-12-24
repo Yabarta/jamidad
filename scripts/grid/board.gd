@@ -19,6 +19,9 @@ func _ready() -> void:
 			_register(grid_object)
 	queue_redraw()
 
+func _unhandled_input(event: InputEvent) -> void:
+	if event.is_action_pressed("restart"):
+		get_tree().reload_current_scene()
 
 func _draw() -> void:
 	var total_size: Vector2 = Vector2(size_in_cells * tile_size)
