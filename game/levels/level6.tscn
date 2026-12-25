@@ -88,7 +88,7 @@ position = Vector2(172, 178)
 
 [node name="NextLevel" parent="Board" unique_id=1621385418 instance=ExtResource("5_8p5x7")]
 position = Vector2(262, 173)
-target_level = "level6"
+target_level = "levelFinal"
 
 [node name="ElementalGift6" parent="Board" unique_id=2117235392 instance=ExtResource("7_o7ggp")]
 position = Vector2(406, 126)
