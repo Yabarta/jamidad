@@ -10,6 +10,7 @@
 [ext_resource type="Resource" uid="uid://cnj76pfjvufw1" path="res://game/elements/feather.tres" id="8_gbr52"]
 [ext_resource type="Resource" uid="uid://buemjnusashhf" path="res://game/elements/electricity.tres" id="9_mhd76"]
 [ext_resource type="PackedScene" uid="uid://byy1dr5rdpxbr" path="res://game/objects/power_platform.tscn" id="10_mhd76"]
+[ext_resource type="PackedScene" uid="uid://b6rrufgfsmh6r" path="res://game/objects/obstacule.tscn" id="11_5ws2y"]
 
 [node name="Level3" type="Node2D" unique_id=1160166967]
 
@@ -40,9 +41,6 @@ position = Vector2(504, 27)
 [node name="Madera7" parent="Board" unique_id=78795967 instance=ExtResource("4_er7us")]
 position = Vector2(80, 77)
 
-[node name="Madera8" parent="Board" unique_id=1742059717 instance=ExtResource("4_er7us")]
-position = Vector2(172, 23)
-
 [node name="Madera9" parent="Board" unique_id=1454082099 instance=ExtResource("4_er7us")]
 position = Vector2(27, 127)
 
@@ -67,11 +65,9 @@ position = Vector2(542, 309)
 [node name="Madera16" parent="Board" unique_id=480155598 instance=ExtResource("4_er7us")]
 position = Vector2(404, 310)
 
-[node name="Madera2" parent="Board" unique_id=812634649 instance=ExtResource("4_er7us")]
-position = Vector2(124, 25)
-
 [node name="NextLevel" parent="Board" unique_id=1621385418 instance=ExtResource("6_uwqov")]
 position = Vector2(600, 25)
+target_level = "level4"
 
 [node name="Fan" parent="Board" unique_id=595711745 node_paths=PackedStringArray("board") instance=ExtResource("5_gbr52")]
 position = Vector2(39, 224)
@@ -109,3 +105,6 @@ position = Vector2(599, 306)
 [node name="PowerPlatform" parent="Board" unique_id=10650625 node_paths=PackedStringArray("fans") instance=ExtResource("10_mhd76")]
 position = Vector2(405, 356)
 fans = [NodePath("../Fan3"), NodePath("../Fan2")]
+
+[node name="Obstaculo" parent="Board" unique_id=1077704398 instance=ExtResource("11_5ws2y")]
+position = Vector2(129, 25)

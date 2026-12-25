@@ -72,8 +72,11 @@ func has_object(grid_object: GridObject) -> bool:
 	return _objects.has(grid_object)
 
 func remove_object(grid_object: GridObject) -> void:
-	_objects.erase(grid_object)
+	release_object(grid_object)
 	grid_object.queue_free()
+
+func release_object(grid_object: GridObject) -> void:
+	_objects.erase(grid_object)
 
 
 func get_objects_at(cell: Vector2i) -> Array[GridObject]:

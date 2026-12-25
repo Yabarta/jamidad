@@ -23,5 +23,5 @@ func on_entered(mover: GridObject) -> void:
 		call_deferred("push_soul", mover)
 
 func push_soul(mover: GridObject) -> void:
-	if board != null:
+	if board != null and board.has_object(mover):
 		board.try_move(mover, push_dir)
