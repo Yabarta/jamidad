@@ -11,7 +11,7 @@ var _esperando_cierre: bool = false
 var _slide_id: int = 0
 
 func _ready() -> void:
-	super()
+	super._ready()
 	if anim != null:
 		anim.animation_looped.connect(_on_anim_end)
 		anim.animation_finished.connect(_on_anim_end)

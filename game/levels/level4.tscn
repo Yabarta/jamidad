@@ -15,97 +15,100 @@
 [node name="Level4" type="Node2D" unique_id=1160166967]
 
 [node name="Board" type="Node2D" parent="." unique_id=1901754042]
+position = Vector2(0.5, 0.5)
 script = ExtResource("1_jypa1")
 
 [node name="Trap" parent="Board" unique_id=85332938 instance=ExtResource("2_x1038")]
-position = Vector2(28, 72)
+position = Vector2(28, 155)
 
 [node name="Trap2" parent="Board" unique_id=61249438 instance=ExtResource("2_x1038")]
-position = Vector2(354, 237)
+position = Vector2(354, 320)
 
-[node name="dog" parent="Board" unique_id=1683186150 instance=ExtResource("3_c7h4b")]
-position = Vector2(43, 289)
-
-[node name="Madera4" parent="Board" unique_id=1278198659 instance=ExtResource("4_reht2")]
-position = Vector2(501, 75)
-
-[node name="Madera6" parent="Board" unique_id=1258756105 instance=ExtResource("4_reht2")]
-position = Vector2(409, 75)
-
-[node name="Madera7" parent="Board" unique_id=78795967 instance=ExtResource("4_reht2")]
-position = Vector2(73, 74)
-
-[node name="Madera9" parent="Board" unique_id=1454082099 instance=ExtResource("4_reht2")]
-position = Vector2(29, 122)
-
-[node name="Madera10" parent="Board" unique_id=881082684 instance=ExtResource("4_reht2")]
-position = Vector2(645, 362)
-
-[node name="Madera11" parent="Board" unique_id=739583489 instance=ExtResource("4_reht2")]
-position = Vector2(645, 315)
-
-[node name="Madera12" parent="Board" unique_id=631048561 instance=ExtResource("4_reht2")]
-position = Vector2(455, 75)
-
-[node name="Madera14" parent="Board" unique_id=1481298382 instance=ExtResource("4_reht2")]
-position = Vector2(500, 30)
-
-[node name="Madera16" parent="Board" unique_id=480155598 instance=ExtResource("4_reht2")]
-position = Vector2(106, 293)
-
-[node name="Madera17" parent="Board" unique_id=317317708 instance=ExtResource("4_reht2")]
-position = Vector2(408, 29)
-
-[node name="NextLevel" parent="Board" unique_id=1621385418 instance=ExtResource("5_bed4q")]
-position = Vector2(453, 27)
-target_level = "level5"
-
-[node name="Fan" parent="Board" unique_id=595711745 node_paths=PackedStringArray("board") instance=ExtResource("6_t83kj")]
-position = Vector2(646, 261)
-board = NodePath("..")
-start_cell = Vector2i(13, 5)
-wind_dir = Vector2i(-1, 0)
-range_cells = 3
-
-[node name="ElementalGift2" parent="Board" unique_id=1168555617 instance=ExtResource("7_w41ku")]
-position = Vector2(598, 313)
-element = ExtResource("8_ghvuk")
-
-[node name="Fan2" parent="Board" unique_id=1940448207 instance=ExtResource("6_t83kj")]
-position = Vector2(26, 222)
-start_cell = Vector2i(0, 4)
+[node name="Fan" parent="Board" unique_id=1940448207 instance=ExtResource("6_t83kj")]
+position = Vector2(26, 305)
+start_cell = Vector2i(0, 6)
 range_cells = 4
 
-[node name="Fan3" parent="Board" unique_id=1840240420 instance=ExtResource("6_t83kj")]
-position = Vector2(177, 349)
-start_cell = Vector2i(4, 7)
+[node name="Fan1" parent="Board" unique_id=1840240420 instance=ExtResource("6_t83kj")]
+position = Vector2(177, 432)
+start_cell = Vector2i(4, 9)
 wind_dir = Vector2i(0, -1)
 range_cells = 4
 
-[node name="ElementalGift4" parent="Board" unique_id=1581112707 instance=ExtResource("7_w41ku")]
-position = Vector2(285, 294)
+[node name="Fan2" parent="Board" unique_id=595711745 node_paths=PackedStringArray("board") instance=ExtResource("6_t83kj")]
+position = Vector2(646, 344)
+board = NodePath("..")
+start_cell = Vector2i(13, 7)
+wind_dir = Vector2i(-1, 0)
+range_cells = 3
+
+[node name="ElementalGift" parent="Board" unique_id=2117235392 instance=ExtResource("7_w41ku")]
+position = Vector2(176, 218)
 element = ExtResource("9_5l885")
 
-[node name="ElementalGift6" parent="Board" unique_id=2117235392 instance=ExtResource("7_w41ku")]
-position = Vector2(176, 135)
+[node name="ElementalGift1" parent="Board" unique_id=1581112707 instance=ExtResource("7_w41ku")]
+position = Vector2(285, 377)
 element = ExtResource("9_5l885")
 
-[node name="PowerPlatform" parent="Board" unique_id=10650625 node_paths=PackedStringArray("fans") instance=ExtResource("10_2p67u")]
-position = Vector2(282, 128)
-fans = [NodePath("../Fan3"), NodePath("../Fan2")]
+[node name="ElementalGift2" parent="Board" unique_id=1168555617 instance=ExtResource("7_w41ku")]
+position = Vector2(598, 396)
+element = ExtResource("8_ghvuk")
 
-[node name="PowerPlatform2" parent="Board" unique_id=356472599 node_paths=PackedStringArray("fans") instance=ExtResource("10_2p67u")]
-position = Vector2(39, 349)
-fans = [NodePath("../Fan")]
+[node name="Obstaculo" parent="Board" unique_id=140620833 instance=ExtResource("11_s7ov6")]
+position = Vector2(18, 15)
+cell_size = Vector2i(14, 2)
 
-[node name="Obstaculo" parent="Board" unique_id=1077704398 instance=ExtResource("11_s7ov6")]
-position = Vector2(557, 313)
+[node name="Obstaculo1" parent="Board" unique_id=199569642 instance=ExtResource("11_s7ov6")]
+position = Vector2(75, 204)
 
-[node name="Obstaculo4" parent="Board" unique_id=199569642 instance=ExtResource("11_s7ov6")]
-position = Vector2(75, 121)
+[node name="Obstaculo2" parent="Board" unique_id=1307652158 instance=ExtResource("11_s7ov6")]
+position = Vector2(120, 155)
 
-[node name="Obstaculo3" parent="Board" unique_id=1307652158 instance=ExtResource("11_s7ov6")]
-position = Vector2(120, 72)
+[node name="Obstaculo3" parent="Board" unique_id=1077704398 instance=ExtResource("11_s7ov6")]
+position = Vector2(557, 396)
+cell_size = Vector2i(1, 2)
 
-[node name="Obstaculo2" parent="Board" unique_id=1886079837 instance=ExtResource("11_s7ov6")]
-position = Vector2(557, 360)
+[node name="Madera" parent="Board" unique_id=1454082099 instance=ExtResource("4_reht2")]
+position = Vector2(29, 205)
+
+[node name="Madera1" parent="Board" unique_id=78795967 instance=ExtResource("4_reht2")]
+position = Vector2(73, 157)
+
+[node name="Madera2" parent="Board" unique_id=480155598 instance=ExtResource("4_reht2")]
+position = Vector2(106, 376)
+
+[node name="Madera3" parent="Board" unique_id=1258756105 instance=ExtResource("4_reht2")]
+position = Vector2(409, 158)
+
+[node name="Madera4" parent="Board" unique_id=317317708 instance=ExtResource("4_reht2")]
+position = Vector2(408, 112)
+
+[node name="Madera5" parent="Board" unique_id=631048561 instance=ExtResource("4_reht2")]
+position = Vector2(455, 158)
+
+[node name="Madera6" parent="Board" unique_id=1278198659 instance=ExtResource("4_reht2")]
+position = Vector2(501, 158)
+
+[node name="Madera7" parent="Board" unique_id=1481298382 instance=ExtResource("4_reht2")]
+position = Vector2(500, 113)
+
+[node name="Madera8" parent="Board" unique_id=881082684 instance=ExtResource("4_reht2")]
+position = Vector2(645, 445)
+
+[node name="Madera9" parent="Board" unique_id=739583489 instance=ExtResource("4_reht2")]
+position = Vector2(645, 398)
+
+[node name="dog" parent="Board" unique_id=1683186150 instance=ExtResource("3_c7h4b")]
+position = Vector2(43, 372)
+
+[node name="NextLevel" parent="Board" unique_id=1621385418 instance=ExtResource("5_bed4q")]
+position = Vector2(453, 110)
+target_level = "level5"
+
+[node name="PowerPlatform" parent="Board" unique_id=356472599 node_paths=PackedStringArray("fans") instance=ExtResource("10_2p67u")]
+position = Vector2(39, 432)
+fans = [NodePath("../Fan2")]
+
+[node name="PowerPlatform1" parent="Board" unique_id=10650625 node_paths=PackedStringArray("fans") instance=ExtResource("10_2p67u")]
+position = Vector2(282, 211)
+fans = [NodePath("../Fan1"), NodePath("../Fan")]
