@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://5p4i45nitn0h"]
 
-[ext_resource type="Texture2D" uid="uid://c5uu8djqf3b0b" path="res://art/menu/bckMenu.png" id="1_5d27k"]
-[ext_resource type="Script" uid="uid://dxobcvl0cnwgg" path="res://scripts/main_menu.gd" id="1_qnvmd"]
+[ext_resource type="Script" uid="uid://dxobcvl0cnwgg" path="res://scripts/main_menu.gd" id="1_48qmy"]
+[ext_resource type="Texture2D" uid="uid://c5uu8djqf3b0b" path="res://art/menu/bckMenu.png" id="2_f0t8x"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mmonu"]
 bg_color = Color(0, 0, 0, 1)
@@ -18,14 +18,14 @@ bg_color = Color(0, 0, 0, 1)
 [node name="MainMenu" type="Control" unique_id=429728181]
 layout_mode = 3
 anchors_preset = 0
-script = ExtResource("1_qnvmd")
+script = ExtResource("1_48qmy")
 
 [node name="background" type="TextureRect" parent="." unique_id=1414041194]
 layout_mode = 0
 offset_right = 1188.0
 offset_bottom = 741.0
 scale = Vector2(0.97, 0.88)
-texture = ExtResource("1_5d27k")
+texture = ExtResource("2_f0t8x")
 
 [node name="title" type="Label" parent="." unique_id=1498469969]
 layout_mode = 0

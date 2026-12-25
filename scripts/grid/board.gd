@@ -13,6 +13,9 @@ var _objects: Array[GridObject] = []
 
 
 func _ready() -> void:
+	MenuMusic.stop()
+	if not LevelMusic.playing:
+		LevelMusic.play()
 	for child: Node in get_children():
 		var grid_object: GridObject = child as GridObject
 		if grid_object != null:

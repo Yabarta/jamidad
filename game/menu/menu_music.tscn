@@ -4,4 +4,5 @@
 
 [node name="MenuMusic" type="AudioStreamPlayer" unique_id=1770640376]
 stream = ExtResource("1_gldk3")
+volume_db = -12.772
 autoplay = true

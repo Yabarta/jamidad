@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cti7w4ln07xbl"]
+
+[ext_resource type="AudioStream" uid="uid://cwcopup38awj" path="res://art/sound/musicaniveles.wav" id="1_lvlmu"]
+
+[node name="LevelMusic" type="AudioStreamPlayer" unique_id=1402957318]
+stream = ExtResource("1_lvlmu")
+volume_db = -11.4
