@@ -2,7 +2,7 @@ class_name Board
 extends Node2D
 
 @export var tile_size: int = 48
-@export var size_in_cells: Vector2i = Vector2i(14, 8)
+@export var size_in_cells: Vector2i = Vector2i(14, 10)
 
 @export_group("Colores")
 @export var background_color: Color = Color(0.0, 0.0, 0.0, 0.0)
@@ -51,6 +51,8 @@ func try_move(mover: GridObject, direction: Vector2i, can_push: bool = true) -> 
 			continue
 		if not can_push or not _can_push(mover, other):
 			return false
+		if other.cell_size != Vector2i.ONE:
+			return false
 		if not try_move(other, direction, false):
 			return false
 	mover.cell = target
@@ -67,10 +69,10 @@ func _notify_changed() -> void:
 
 func add_object(grid_object: GridObject, at_cell: Vector2i) -> void:
 	add_child(grid_object)
-	grid_object.position = cell_to_position(at_cell)
+	grid_object.cell = at_cell
+	_place_object_at_cell(grid_object, at_cell)
 	_register(grid_object)
 
-## Si el objeto sigue en el tablero (no se ha roto ni consumido).
 func has_object(grid_object: GridObject) -> bool:
 	return _objects.has(grid_object)
 
@@ -81,21 +83,24 @@ func remove_object(grid_object: GridObject) -> void:
 func release_object(grid_object: GridObject) -> void:
 	_objects.erase(grid_object)
 
-
 func get_objects_at(cell: Vector2i) -> Array[GridObject]:
 	var found: Array[GridObject] = []
 	for grid_object: GridObject in _objects:
-		if grid_object.cell == cell:
+		if grid_object.occupies_cell(cell):
 			found.append(grid_object)
 	return found
-
 
 func is_inside(cell: Vector2i) -> bool:
 	return cell.x >= 0 and cell.y >= 0 and cell.x < size_in_cells.x and cell.y < size_in_cells.y
 
-
 func cell_to_position(cell: Vector2i) -> Vector2:
 	return Vector2(cell * tile_size) + Vector2.ONE * (tile_size * 0.5)
+
+func _place_object_at_cell(grid_object: GridObject, at_cell: Vector2i) -> void:
+	if grid_object.cell_size == Vector2i.ONE:
+		grid_object.position = cell_to_position(at_cell)
+	else:
+		grid_object.position = Vector2(at_cell * tile_size)
 
 func _can_push(mover: GridObject, other: GridObject) -> bool:
 	if mover.is_soul:
@@ -109,13 +114,11 @@ func _blocks(obstacle: GridObject, mover: GridObject) -> bool:
 		return obstacle.blocks_dog
 	return obstacle.blocks_dog or obstacle.blocks_soul
 
-
 func _register(grid_object: GridObject) -> void:
 	grid_object.board = self
 	grid_object.cell = _position_to_cell(grid_object.position)
-	grid_object.position = cell_to_position(grid_object.cell)
+	_place_object_at_cell(grid_object, grid_object.cell)
 	_objects.append(grid_object)
-
 
 func _position_to_cell(pixel_position: Vector2) -> Vector2i:
 	return Vector2i((pixel_position / float(tile_size)).floor())

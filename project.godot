@@ -22,8 +22,8 @@ LevelMusic="*uid://cti7w4ln07xbl"
 
 [display]
 
-window/size/viewport_width=672
-window/size/viewport_height=384
+window/size/viewport_width=674
+window/size/viewport_height=482
 window/stretch/mode="canvas_items"
 
 [editor_plugins]

@@ -27,6 +27,7 @@ func _on_move_blocked(_dir: Vector2i) -> void:
 	pass
 
 func _ready() -> void:
+	super._ready()
 	_reiniciar_input()
 
 func _process(delta: float) -> void:
