@@ -21,6 +21,9 @@ func slide_to(target_position: Vector2) -> void:
 	_tween = create_tween()
 	_tween.tween_property(self, "position", target_position, move_duration)
 
+func wait_until_still() -> void:
+	if _tween != null and _tween.is_running():
+		await _tween.finished
 
 func on_entered(_mover: GridObject) -> void:
 	pass
