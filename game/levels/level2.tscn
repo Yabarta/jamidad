@@ -29,10 +29,12 @@ position = Vector2(417.5, 194.5)
 
 [node name="Obstaculo" parent="Board" unique_id=1454139871 instance=ExtResource("8_v1e6q")]
 position = Vector2(14.5, 18.5)
+transparent_in_game = true
 cell_size = Vector2i(14, 2)
 
 [node name="Obstaculo1" parent="Board" unique_id=1077704398 instance=ExtResource("8_v1e6q")]
 position = Vector2(25.5, 204.5)
+transparent_in_game = true
 cell_size = Vector2i(4, 6)
 
 [node name="Madera" parent="Board" unique_id=881082684 instance=ExtResource("4_6j5gc")]

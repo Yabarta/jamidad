@@ -7,6 +7,7 @@ extends Node2D
 @export var is_pushable_by_soul: bool = false
 @export var is_soul: bool = false
 @export var move_duration: float = 0.15
+@export var transparent_in_game: bool = false
 
 @export var cell_size: Vector2i = Vector2i.ONE:
 	set(value):
@@ -20,6 +21,10 @@ var _tween: Tween = null
 
 func _ready() -> void:
 	_apply_visual_size()
+	if transparent_in_game:
+		var sprite := _find_sprite()
+		if sprite != null:
+			sprite.modulate.a = 0.0
 
 func _apply_visual_size() -> void:
 	var sprite := _find_sprite()

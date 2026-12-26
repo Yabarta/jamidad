@@ -2,33 +2,51 @@
 
 [ext_resource type="Script" uid="uid://p5wn5kygj8cp" path="res://scripts/back_to_menu.gd" id="1_2euob"]
 [ext_resource type="Texture2D" uid="uid://c5uu8djqf3b0b" path="res://art/menu/bckMenu.png" id="2_cnsw0"]
+[ext_resource type="FontFile" uid="uid://b0ol0dp16ofem" path="res://Jersey10-Regular.ttf" id="3_yi5i7"]
+[ext_resource type="Texture2D" uid="uid://w6stc23c48aj" path="res://art/buttons/Button.png" id="4_h8esg"]
+[ext_resource type="Texture2D" uid="uid://cy7crkyvkk32e" path="res://art/buttons/PressedButton.png" id="5_tjkx2"]
+[ext_resource type="Texture2D" uid="uid://14jhh2a4r0eu" path="res://art/buttons/HoverButton.png" id="6_q73t7"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2euob"]
-bg_color = Color(0, 0, 0, 1)
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_o5i6s"]
+content_margin_bottom = 20.0
+texture = ExtResource("4_h8esg")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2liyf"]
+texture = ExtResource("5_tjkx2")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qrwhq"]
+content_margin_bottom = 20.0
+texture = ExtResource("6_q73t7")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_st80g"]
+texture = ExtResource("5_tjkx2")
 
 [node name="Credits" type="Control" unique_id=728926276]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_right = 244.49756
+offset_bottom = 174.84839
 grow_horizontal = 2
 grow_vertical = 2
+scale = Vector2(0.7338071, 0.7338071)
 script = ExtResource("1_2euob")
 
 [node name="background" type="TextureRect" parent="." unique_id=690452566]
 layout_mode = 0
 offset_right = 1188.0
 offset_bottom = 741.0
-scale = Vector2(0.97, 0.88)
+scale = Vector2(0.77466846, 0.886446)
 texture = ExtResource("2_cnsw0")
 
 [node name="instrucciones" type="RichTextLabel" parent="." unique_id=99690936]
 modulate = Color(0, 0, 0, 1)
 layout_mode = 0
-offset_left = 604.0
-offset_top = 213.0
-offset_right = 1006.0
-offset_bottom = 276.0
+offset_left = 455.16046
+offset_top = 212.58994
+offset_right = 857.16046
+offset_bottom = 275.58994
 theme_override_font_sizes/normal_font_size = 32
 text = "Aquí irán los créditos."
 scroll_active = false
@@ -36,15 +54,22 @@ horizontal_alignment = 1
 
 [node name="buttonContainer" type="VBoxContainer" parent="." unique_id=468263871]
 layout_mode = 0
-offset_left = 637.0
-offset_top = 549.0
-offset_right = 878.0
-offset_bottom = 613.0
+offset_left = 464.69977
+offset_top = 511.03354
+offset_right = 814.69977
+offset_bottom = 639.03357
 
-[node name="buttonMenu" type="Button" parent="buttonContainer" unique_id=1832033015]
+[node name="buttonMenu" type="Button" parent="buttonContainer" unique_id=665232428]
+custom_minimum_size = Vector2(350, 128)
+custom_maximum_size = Vector2(512, 128)
 layout_mode = 2
-theme_override_font_sizes/font_size = 48
-theme_override_styles/normal = SubResource("StyleBoxFlat_2euob")
+theme_override_fonts/font = ExtResource("3_yi5i7")
+theme_override_font_sizes/font_size = 58
+theme_override_styles/normal = SubResource("StyleBoxTexture_o5i6s")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_2liyf")
+theme_override_styles/hover = SubResource("StyleBoxTexture_qrwhq")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_st80g")
+keep_pressed_outside = true
 text = "Menú Principal"
 
 [connection signal="pressed" from="buttonContainer/buttonMenu" to="." method="_on_button_menu_pressed"]

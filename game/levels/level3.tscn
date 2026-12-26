@@ -20,6 +20,7 @@ position = Vector2(0.5, 0.5)
 script = ExtResource("1_ngbdh")
 
 [node name="Sprite2D" type="Sprite2D" parent="Board" unique_id=1757171941]
+z_index = -1
 position = Vector2(336.23175, 239.83263)
 scale = Vector2(0.33471933, 0.3347193)
 texture = ExtResource("2_pb0gm")
@@ -32,16 +33,19 @@ position = Vector2(283, 313)
 
 [node name="Obstaculo" parent="Board" unique_id=1077704398 instance=ExtResource("11_5ws2y")]
 position = Vector2(17, 18)
+transparent_in_game = true
 cell_size = Vector2i(14, 2)
 
 [node name="Obstaculo1" parent="Board" unique_id=2093371374 instance=ExtResource("11_5ws2y")]
 position = Vector2(123, 110)
+transparent_in_game = true
 cell_size = Vector2i(8, 1)
 
 [node name="Fan" parent="Board" unique_id=595711745 node_paths=PackedStringArray("board") instance=ExtResource("5_gbr52")]
 position = Vector2(25.5, 306.5)
 board = NodePath("..")
 start_cell = Vector2i(0, 6)
+range_cells = 4
 
 [node name="Fan1" parent="Board" unique_id=966858690 instance=ExtResource("5_gbr52")]
 position = Vector2(235.5, 443.5)
@@ -59,7 +63,7 @@ range_cells = 4
 position = Vector2(644, 317)
 start_cell = Vector2i(13, 6)
 wind_dir = Vector2i(-1, 0)
-range_cells = 4
+range_cells = 3
 
 [node name="ElementalGift" parent="Board" unique_id=1168555617 instance=ExtResource("5_mddrn")]
 position = Vector2(66, 396)
@@ -118,6 +122,7 @@ position = Vector2(30, 118)
 [node name="NextLevel" parent="Board" unique_id=1621385418 instance=ExtResource("6_uwqov")]
 position = Vector2(645, 117)
 target_level = "level4"
+is_felpudo = true
 
 [node name="PowerPlatform" parent="Board" unique_id=10650625 node_paths=PackedStringArray("fans") instance=ExtResource("10_mhd76")]
 position = Vector2(398, 401)

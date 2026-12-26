@@ -56,16 +56,20 @@ element = ExtResource("8_ghvuk")
 
 [node name="Obstaculo" parent="Board" unique_id=140620833 instance=ExtResource("11_s7ov6")]
 position = Vector2(18, 15)
+transparent_in_game = true
 cell_size = Vector2i(14, 2)
 
 [node name="Obstaculo1" parent="Board" unique_id=199569642 instance=ExtResource("11_s7ov6")]
 position = Vector2(75, 204)
+transparent_in_game = true
 
 [node name="Obstaculo2" parent="Board" unique_id=1307652158 instance=ExtResource("11_s7ov6")]
 position = Vector2(120, 155)
+transparent_in_game = true
 
 [node name="Obstaculo3" parent="Board" unique_id=1077704398 instance=ExtResource("11_s7ov6")]
 position = Vector2(557, 396)
+transparent_in_game = true
 cell_size = Vector2i(1, 2)
 
 [node name="Madera" parent="Board" unique_id=1454082099 instance=ExtResource("4_reht2")]
@@ -104,6 +108,7 @@ position = Vector2(43, 372)
 [node name="NextLevel" parent="Board" unique_id=1621385418 instance=ExtResource("5_bed4q")]
 position = Vector2(453, 110)
 target_level = "level5"
+is_felpudo = true
 
 [node name="PowerPlatform" parent="Board" unique_id=356472599 node_paths=PackedStringArray("fans") instance=ExtResource("10_2p67u")]
 position = Vector2(39, 432)
