@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://dimb2pp3uttji" path="res://game/objects/next_level.tscn" id="6_6j5gc"]
 [ext_resource type="Texture2D" uid="uid://dkc3g4x12vm1f" path="res://art/background/Patio.PNG" id="7_6j5gc"]
 [ext_resource type="PackedScene" uid="uid://b6rrufgfsmh6r" path="res://game/objects/obstacule.tscn" id="8_v1e6q"]
+[ext_resource type="Texture2D" uid="uid://d1c6y5p1avxad" path="res://art/story/transition23.png" id="9_y27mx"]
 
 [node name="Level2" type="Node2D" unique_id=1160166967]
 
@@ -80,3 +81,4 @@ position = Vector2(603.5, 139.5)
 [node name="NextLevel" parent="Board" unique_id=1621385418 instance=ExtResource("6_6j5gc")]
 position = Vector2(356.5, 447.5)
 target_level = "level3"
+transition_image = ExtResource("9_y27mx")

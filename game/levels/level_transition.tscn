@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://cof87ooy3lxfa"]
+
+[ext_resource type="FontFile" uid="uid://b0ol0dp16ofem" path="res://Jersey10-Regular.ttf" id="1_fwqxj"]
+[ext_resource type="Script" uid="uid://cy7lifcivxvtb" path="res://scripts/transitionImage.gd" id="1_n07g3"]
+
+[node name="LevelTransition" type="Node2D" unique_id=1597575223]
+script = ExtResource("1_n07g3")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1514423707]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=2102773256]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1196374172]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=1539049367]
+offset_left = 170.0
+offset_top = 62.0
+offset_right = 529.0
+offset_bottom = 101.0
+theme_override_colors/font_color = Color(0, 0.6515054, 0.65150535, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0.7764706, 1)
+theme_override_constants/outline_size = 12
+theme_override_fonts/font = ExtResource("1_fwqxj")
+theme_override_font_sizes/font_size = 35
+text = "Pulsa ESPACIO para continuar"
