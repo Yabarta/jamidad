@@ -13,6 +13,7 @@
 [ext_resource type="PackedScene" uid="uid://byy1dr5rdpxbr" path="res://game/objects/power_platform.tscn" id="11_rvn7g"]
 
 [node name="Level3" type="Node2D" unique_id=1160166967]
+position = Vector2(2, 92)
 
 [node name="Board" type="Node2D" parent="." unique_id=1901754042]
 script = ExtResource("1_5m6hh")
@@ -75,6 +76,10 @@ position = Vector2(646, 25)
 
 [node name="Obstaculo6" parent="Board" unique_id=1077704398 instance=ExtResource("8_6yk8t")]
 position = Vector2(645, 113)
+
+[node name="Obstaculo16" parent="Board" unique_id=25134624 instance=ExtResource("8_6yk8t")]
+position = Vector2(296, -50)
+scale = Vector2(20, 2)
 
 [node name="Obstaculo8" parent="Board" unique_id=966932389 instance=ExtResource("8_6yk8t")]
 position = Vector2(551, 71)
