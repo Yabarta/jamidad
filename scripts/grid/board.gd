@@ -37,7 +37,6 @@ func _unhandled_input(event: InputEvent) -> void:
 func _reiniciar() -> void:
 	if Transition.en_curso:
 		return
-	# Congela el tablero para que nada se mueva ni cambie de nivel a medias.
 	process_mode = Node.PROCESS_MODE_DISABLED
 	Transition.reiniciar_nivel()
 

@@ -1,6 +1,4 @@
 extends CanvasLayer
-## Fundido a negro al reiniciar. Es un autoload para que siga vivo
-## mientras el nivel se vuelve a cargar.
 
 @export var duracion_cierre: float = 0.3
 @export var duracion_en_negro: float = 0.1
