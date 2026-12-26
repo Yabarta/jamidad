@@ -15,6 +15,8 @@ func on_board_changed() -> void:
 	if has_power == _is_powered:
 		return
 	_is_powered = has_power
+	if _is_powered:
+		Sounds.zap.play()
 	_sprite.modulate = POWERED_COLOR if _is_powered else Color.WHITE
 	for fan: Fan in fans:
 		fan.set_active(not _is_powered)

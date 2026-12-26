@@ -2,13 +2,13 @@
 
 importer="wav"
 type="AudioStreamWAV"
-uid="uid://d13f1l4oy5b48"
-path="res://.godot/imported/zap.wav-2577dd1e15a2a722ee94854b76c70b00.sample"
+uid="uid://dcddvxptthhha"
+path="res://.godot/imported/woodBreak.wav-fedcf3b4b77c04e5c831745dddbb5da9.sample"
 
 [deps]
 
-source_file="res://sounds/zap.wav"
-dest_files=["res://.godot/imported/zap.wav-2577dd1e15a2a722ee94854b76c70b00.sample"]
+source_file="res://art/sound/woodBreak.wav"
+dest_files=["res://.godot/imported/woodBreak.wav-fedcf3b4b77c04e5c831745dddbb5da9.sample"]
 
 [params]
 

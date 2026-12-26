@@ -63,6 +63,8 @@ func try_move(mover: GridObject, direction: Vector2i, can_push: bool = true) -> 
 			return false
 		if not try_move(other, direction, false):
 			return false
+		if mover is Dog:
+			Sounds.wood_step.play()
 	mover.cell = target
 	mover.slide_to(cell_to_position(target))
 	for other: GridObject in get_objects_at(target):

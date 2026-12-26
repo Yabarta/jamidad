@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://df8q248d0pf7g"]
+
+[ext_resource type="Script" path="res://scripts/sounds.gd" id="1_snds"]
+[ext_resource type="AudioStream" uid="uid://b10rcyptynxso" path="res://art/sound/woodStep.wav" id="2_step"]
+[ext_resource type="AudioStream" uid="uid://btn6a7lsuar2t" path="res://art/sound/powerUpPickup.mp3" id="3_power"]
+[ext_resource type="AudioStream" uid="uid://dcddvxptthhha" path="res://art/sound/woodBreak.wav" id="4_break"]
+[ext_resource type="AudioStream" uid="uid://d13f1l4oy5b48" path="res://art/sound/zap.wav" id="5_zap"]
+
+[node name="Sounds" type="Node" unique_id=1284650937]
+script = ExtResource("1_snds")
+
+[node name="WoodStep" type="AudioStreamPlayer" parent="." unique_id=1284650938]
+stream = ExtResource("2_step")
+volume_db = -8.0
+max_polyphony = 2
+
+[node name="PowerPickup" type="AudioStreamPlayer" parent="." unique_id=1284650939]
+stream = ExtResource("3_power")
+volume_db = -12.0
+
+[node name="WoodBreak" type="AudioStreamPlayer" parent="." unique_id=1284650940]
+stream = ExtResource("4_break")
+volume_db = -14.0
+
+[node name="Zap" type="AudioStreamPlayer" parent="." unique_id=1284650941]
+stream = ExtResource("5_zap")
+volume_db = -13.0
