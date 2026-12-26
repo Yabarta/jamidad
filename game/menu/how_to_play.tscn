@@ -2,45 +2,61 @@
 
 [ext_resource type="Script" uid="uid://p5wn5kygj8cp" path="res://scripts/back_to_menu.gd" id="1_mmonu"]
 [ext_resource type="Texture2D" uid="uid://c5uu8djqf3b0b" path="res://art/menu/bckMenu.png" id="1_yihjc"]
+[ext_resource type="FontFile" uid="uid://b0ol0dp16ofem" path="res://Jersey10-Regular.ttf" id="3_1xgnt"]
+[ext_resource type="Texture2D" uid="uid://w6stc23c48aj" path="res://art/buttons/Button.png" id="4_p105g"]
+[ext_resource type="Texture2D" uid="uid://cy7crkyvkk32e" path="res://art/buttons/PressedButton.png" id="5_nm844"]
+[ext_resource type="Texture2D" uid="uid://14jhh2a4r0eu" path="res://art/buttons/HoverButton.png" id="6_68q73"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dcsfb"]
-bg_color = Color(0, 0, 0, 1)
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hhlbe"]
+content_margin_bottom = 20.0
+texture = ExtResource("4_p105g")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jwl48"]
+texture = ExtResource("5_nm844")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_m3ghs"]
+content_margin_bottom = 20.0
+texture = ExtResource("6_68q73")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_36nwh"]
+texture = ExtResource("5_nm844")
 
 [node name="HowToPlay" type="Control" unique_id=1321547758]
 layout_mode = 3
 anchors_preset = 0
+scale = Vector2(0.6575117, 0.6575117)
 script = ExtResource("1_mmonu")
 
 [node name="background" type="TextureRect" parent="." unique_id=1109570607]
 layout_mode = 0
 offset_right = 1188.0
 offset_bottom = 741.0
-scale = Vector2(0.97, 0.88)
+scale = Vector2(0.863022, 0.99000835)
 texture = ExtResource("1_yihjc")
 
 [node name="Panel" type="ColorRect" parent="." unique_id=20581823]
 layout_mode = 0
-offset_left = 100.0
-offset_top = 20.0
-offset_right = 1000.0
-offset_bottom = 540.0
+offset_left = 54.751877
+offset_top = 47.147446
+offset_right = 954.7519
+offset_bottom = 567.14746
 color = Color(0, 0, 0, 0.9490196)
 
 [node name="instrucciones" type="RichTextLabel" parent="." unique_id=104747816]
 layout_mode = 0
-offset_left = 140.0
-offset_top = 35.0
-offset_right = 970.0
-offset_bottom = 530.0
+offset_left = 94.75188
+offset_top = 62.147446
+offset_right = 924.7519
+offset_bottom = 557.14746
 theme_override_font_sizes/normal_font_size = 24
 theme_override_font_sizes/bold_font_size = 24
 bbcode_enabled = true
-text = "[center][b]WASD[/b] o flechas: moverte          [b]R[/b]: reiniciar el nivel[/center]
+text = "[center][b]WASD[/b] o [b]flechas de dirección [/b] : Movimiento      [b]R[/b] : Reiniciar el nivel[/center]
 
 [table=2]
-[cell padding=0,10,25,10][img width=48 height=48]res://art/mechanics/door.png[/img][/cell][cell padding=0,10,0,10]Llega a la puerta. Huele a cena. Y a puzles.[/cell]
+[cell padding=0,10,25,10][img width=48 height=48]res://art/mechanics/door.png[/img][/cell][cell padding=0,10,0,10]Llega a la salida. Huele a cena. Y a puzzles.[/cell]
 [cell padding=0,10,25,10][img width=48 height=48]res://art/mechanics/trap.png[/img][/cell][cell padding=0,10,0,10]Queso gratis. ¿Qué podría salir mal?[/cell]
-[cell padding=0,10,25,10][img width=48 height=48 region=0,0,48,48]res://art/player/ghost/Perrete_Fantasma.png[/img][/cell][cell padding=0,10,0,10]No te dejes tu cuerpo atrás.[/cell]
+[cell padding=0,10,25,10][img width=48 height=48 region=0,0,48,48]res://art/player/ghost/Perrete_Fantasma.png[/img][/cell][cell padding=0,10,0,10]No dejes tu cuerpo atrás.[/cell]
 [cell padding=0,10,25,10][img width=48 height=48]res://art/mechanics/Elements/Fire.png[/img][/cell][cell padding=0,10,0,10]Los regalos no son para ti, son para la madera.[/cell]
 [cell padding=0,10,25,10][img width=48 height=48 region=0,0,48,48]res://art/mechanics/wind.png[/img][/cell][cell padding=0,10,0,10]Un frio que te llega hasta el alma... Literalmente.[/cell]
 [/table]"
@@ -48,15 +64,23 @@ scroll_active = false
 
 [node name="buttonContainer" type="VBoxContainer" parent="." unique_id=1726586937]
 layout_mode = 0
-offset_left = 379.0
-offset_top = 549.0
-offset_right = 727.0
-offset_bottom = 616.0
+offset_left = 330.03217
+offset_top = 574.89465
+offset_right = 680.03217
+offset_bottom = 702.89465
+scale = Vector2(1, 0.9952551)
 
 [node name="buttonMenu" type="Button" parent="buttonContainer" unique_id=162397308]
+custom_minimum_size = Vector2(350, 128)
+custom_maximum_size = Vector2(512, 128)
 layout_mode = 2
-theme_override_font_sizes/font_size = 48
-theme_override_styles/normal = SubResource("StyleBoxFlat_dcsfb")
+theme_override_fonts/font = ExtResource("3_1xgnt")
+theme_override_font_sizes/font_size = 58
+theme_override_styles/normal = SubResource("StyleBoxTexture_hhlbe")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_jwl48")
+theme_override_styles/hover = SubResource("StyleBoxTexture_m3ghs")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_36nwh")
+keep_pressed_outside = true
 text = "Menú Principal"
 
 [connection signal="pressed" from="buttonContainer/buttonMenu" to="." method="_on_button_menu_pressed"]

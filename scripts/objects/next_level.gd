@@ -2,6 +2,28 @@ class_name NextLevel
 extends GridObject
 
 @export var target_level: String = ""
+@export var door_texture: Texture2D
+@export var felpudo_texture: Texture2D
+
+@export var is_felpudo: bool = false:
+	set(value):
+		is_felpudo = value
+		if is_node_ready():
+			_actualizar_sprite()
+
+
+func _ready() -> void:
+	super._ready()
+	_actualizar_sprite()
+
+func _actualizar_sprite() -> void:
+	var sprite := _find_sprite()
+	if sprite == null:
+		return
+	var elegida := felpudo_texture if is_felpudo else door_texture
+	if elegida != null:
+		sprite.texture = elegida
+	_apply_visual_size()
 @export var transition_image: Texture2D 
 
 func on_entered(mover: GridObject):

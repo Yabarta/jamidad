@@ -32,14 +32,17 @@ element = ExtResource("7_e7nd3")
 
 [node name="Obstaculo" parent="Board" unique_id=1077704398 instance=ExtResource("9_asq6h")]
 position = Vector2(17.5, 20)
+transparent_in_game = true
 cell_size = Vector2i(14, 3)
 
 [node name="Obstaculo1" parent="Board" unique_id=1341579450 instance=ExtResource("9_asq6h")]
 position = Vector2(17.5, 153)
+transparent_in_game = true
 cell_size = Vector2i(2, 7)
 
 [node name="Obstaculo2" parent="Board" unique_id=497717945 instance=ExtResource("9_asq6h")]
 position = Vector2(611.5, 150)
+transparent_in_game = true
 cell_size = Vector2i(2, 7)
 
 [node name="Madera" parent="Board" unique_id=1095255689 instance=ExtResource("4_3y0nw")]
