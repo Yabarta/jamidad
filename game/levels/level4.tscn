@@ -11,6 +11,7 @@
 [ext_resource type="Resource" uid="uid://buemjnusashhf" path="res://game/elements/electricity.tres" id="9_5l885"]
 [ext_resource type="PackedScene" uid="uid://byy1dr5rdpxbr" path="res://game/objects/power_platform.tscn" id="10_2p67u"]
 [ext_resource type="PackedScene" uid="uid://b6rrufgfsmh6r" path="res://game/objects/obstacule.tscn" id="11_s7ov6"]
+[ext_resource type="Texture2D" uid="uid://c61spua3nxghq" path="res://art/story/transition45.png" id="11_x1038"]
 
 [node name="Level4" type="Node2D" unique_id=1160166967]
 
@@ -109,6 +110,7 @@ position = Vector2(43, 372)
 position = Vector2(453, 110)
 target_level = "level5"
 is_felpudo = true
+transition_image = ExtResource("11_x1038")
 
 [node name="PowerPlatform" parent="Board" unique_id=356472599 node_paths=PackedStringArray("fans") instance=ExtResource("10_2p67u")]
 position = Vector2(39, 432)
