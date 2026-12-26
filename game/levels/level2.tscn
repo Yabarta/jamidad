@@ -6,60 +6,77 @@
 [ext_resource type="PackedScene" uid="uid://c67v6sk2jnqkv" path="res://game/objects/madera.tscn" id="4_6j5gc"]
 [ext_resource type="PackedScene" uid="uid://dwa6td3hhjos4" path="res://game/objects/elemental_gift.tscn" id="5_jcd7h"]
 [ext_resource type="PackedScene" uid="uid://dimb2pp3uttji" path="res://game/objects/next_level.tscn" id="6_6j5gc"]
+[ext_resource type="Texture2D" uid="uid://dkc3g4x12vm1f" path="res://art/background/Patio.PNG" id="7_6j5gc"]
+[ext_resource type="PackedScene" uid="uid://b6rrufgfsmh6r" path="res://game/objects/obstacule.tscn" id="8_v1e6q"]
 
 [node name="Level2" type="Node2D" unique_id=1160166967]
 
 [node name="Board" type="Node2D" parent="." unique_id=1901754042]
+position = Vector2(0.5, 0.5)
 script = ExtResource("1_vpbgf")
 
+[node name="BackGround" type="Sprite2D" parent="Board" unique_id=994121833]
+z_index = -1
+position = Vector2(420.5, 239.50002)
+scale = Vector2(0.41927078, 0.41927087)
+texture = ExtResource("7_6j5gc")
+
 [node name="Trap" parent="Board" unique_id=85332938 instance=ExtResource("2_d57i8")]
-position = Vector2(230, 97)
-
-[node name="dog" parent="Board" unique_id=1683186150 instance=ExtResource("3_jcd7h")]
-position = Vector2(96, 96)
-
-[node name="Madera" parent="Board" unique_id=317317708 instance=ExtResource("4_6j5gc")]
-position = Vector2(303, 357)
-
-[node name="Madera4" parent="Board" unique_id=1278198659 instance=ExtResource("4_6j5gc")]
-position = Vector2(466, 303)
-
-[node name="Madera5" parent="Board" unique_id=146088234 instance=ExtResource("4_6j5gc")]
-position = Vector2(468, 354)
-
-[node name="Madera6" parent="Board" unique_id=1258756105 instance=ExtResource("4_6j5gc")]
-position = Vector2(415, 253)
-
-[node name="Madera7" parent="Board" unique_id=78795967 instance=ExtResource("4_6j5gc")]
-position = Vector2(357, 252)
-
-[node name="Madera8" parent="Board" unique_id=1742059717 instance=ExtResource("4_6j5gc")]
-position = Vector2(303, 249)
-
-[node name="Madera9" parent="Board" unique_id=1454082099 instance=ExtResource("4_6j5gc")]
-position = Vector2(245, 301)
-
-[node name="Madera10" parent="Board" unique_id=881082684 instance=ExtResource("4_6j5gc")]
-position = Vector2(246, 355)
-
-[node name="Madera11" parent="Board" unique_id=739583489 instance=ExtResource("4_6j5gc")]
-position = Vector2(413, 303)
-
-[node name="Madera12" parent="Board" unique_id=631048561 instance=ExtResource("4_6j5gc")]
-position = Vector2(412, 355)
-
-[node name="Madera13" parent="Board" unique_id=737799218 instance=ExtResource("4_6j5gc")]
-position = Vector2(302, 302)
-
-[node name="Madera14" parent="Board" unique_id=1481298382 instance=ExtResource("4_6j5gc")]
-position = Vector2(357, 300)
-
-[node name="Madera2" parent="Board" unique_id=812634649 instance=ExtResource("4_6j5gc")]
-position = Vector2(374, 101)
+position = Vector2(216.5, 164.5)
 
 [node name="ElementalGift" parent="Board" unique_id=2117235392 instance=ExtResource("5_jcd7h")]
-position = Vector2(410, 98)
+position = Vector2(417.5, 194.5)
+
+[node name="Obstaculo" parent="Board" unique_id=1454139871 instance=ExtResource("8_v1e6q")]
+position = Vector2(14.5, 18.5)
+cell_size = Vector2i(14, 2)
+
+[node name="Obstaculo1" parent="Board" unique_id=1077704398 instance=ExtResource("8_v1e6q")]
+position = Vector2(25.5, 204.5)
+cell_size = Vector2i(4, 6)
+
+[node name="Madera" parent="Board" unique_id=881082684 instance=ExtResource("4_6j5gc")]
+position = Vector2(245.5, 448.5)
+
+[node name="Madera1" parent="Board" unique_id=1454082099 instance=ExtResource("4_6j5gc")]
+position = Vector2(244.5, 394.5)
+
+[node name="Madera2" parent="Board" unique_id=317317708 instance=ExtResource("4_6j5gc")]
+position = Vector2(302.5, 450.5)
+
+[node name="Madera3" parent="Board" unique_id=737799218 instance=ExtResource("4_6j5gc")]
+position = Vector2(301.5, 395.5)
+
+[node name="Madera4" parent="Board" unique_id=1742059717 instance=ExtResource("4_6j5gc")]
+position = Vector2(302.5, 342.5)
+
+[node name="Madera5" parent="Board" unique_id=1481298382 instance=ExtResource("4_6j5gc")]
+position = Vector2(356.5, 393.5)
+
+[node name="Madera6" parent="Board" unique_id=78795967 instance=ExtResource("4_6j5gc")]
+position = Vector2(356.5, 345.5)
+
+[node name="Madera7" parent="Board" unique_id=812634649 instance=ExtResource("4_6j5gc")]
+position = Vector2(359.5, 195.5)
+
+[node name="Madera8" parent="Board" unique_id=631048561 instance=ExtResource("4_6j5gc")]
+position = Vector2(411.5, 448.5)
+
+[node name="Madera9" parent="Board" unique_id=739583489 instance=ExtResource("4_6j5gc")]
+position = Vector2(412.5, 396.5)
+
+[node name="Madera10" parent="Board" unique_id=1258756105 instance=ExtResource("4_6j5gc")]
+position = Vector2(414.5, 346.5)
+
+[node name="Madera11" parent="Board" unique_id=146088234 instance=ExtResource("4_6j5gc")]
+position = Vector2(467.5, 447.5)
+
+[node name="Madera12" parent="Board" unique_id=1278198659 instance=ExtResource("4_6j5gc")]
+position = Vector2(465.5, 396.5)
+
+[node name="dog" parent="Board" unique_id=1683186150 instance=ExtResource("3_jcd7h")]
+position = Vector2(603.5, 139.5)
 
 [node name="NextLevel" parent="Board" unique_id=1621385418 instance=ExtResource("6_6j5gc")]
-position = Vector2(357, 354)
+position = Vector2(356.5, 447.5)
 target_level = "level3"
