@@ -3,6 +3,7 @@ extends Control
 func _ready() -> void:
 	get_tree().root.content_scale_size = Vector2i(1100, 640)
 	LevelMusic.stop()
+	FinalMusic.stop()
 	if not MenuMusic.playing:
 		MenuMusic.play()
 

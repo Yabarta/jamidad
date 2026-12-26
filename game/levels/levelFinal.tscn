@@ -16,6 +16,7 @@
 
 [node name="Board" type="Node2D" parent="." unique_id=1901754042]
 script = ExtResource("1_5m6hh")
+es_nivel_final = true
 
 [node name="Trap2" parent="Board" unique_id=61249438 instance=ExtResource("2_sbndy")]
 position = Vector2(603, 361)
