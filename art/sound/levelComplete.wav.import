@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://de1uss1f0bc6o"
-path="res://.godot/imported/levelComplete.wav-a8c937bb848a3d486cb1389f57f32dfb.sample"
+path="res://.godot/imported/levelComplete.wav-1da78c6ed60796e7d830d3d2c0be466f.sample"
 
 [deps]
 
-source_file="res://sounds/levelComplete.wav"
-dest_files=["res://.godot/imported/levelComplete.wav-a8c937bb848a3d486cb1389f57f32dfb.sample"]
+source_file="res://art/sound/levelComplete.wav"
+dest_files=["res://.godot/imported/levelComplete.wav-1da78c6ed60796e7d830d3d2c0be466f.sample"]
 
 [params]
 
