@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://b3gta8ff6q3s"]
+
+[ext_resource type="Script" path="res://scripts/transition.gd" id="1_trans"]
+
+[node name="Transition" type="CanvasLayer" unique_id=1530274861]
+layer = 100
+script = ExtResource("1_trans")
+
+[node name="Negro" type="ColorRect" parent="." unique_id=1530274862]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)

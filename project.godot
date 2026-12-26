@@ -17,6 +17,7 @@ config/features=PackedStringArray("4.7", "GL Compatibility")
 [autoload]
 
 DialogueManager="*uid://c3rodes2l3gxb"
+Transition="*uid://b3gta8ff6q3s"
 MenuMusic="*uid://6nx7wc3ewpn4"
 LevelMusic="*uid://cti7w4ln07xbl"
 FinalMusic="*uid://b3n3gutioidw"
