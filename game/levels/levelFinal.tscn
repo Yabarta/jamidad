@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://cseid88r8mx7d" path="res://game/dog.tscn" id="3_meyac"]
 [ext_resource type="PackedScene" uid="uid://c67v6sk2jnqkv" path="res://game/objects/madera.tscn" id="4_eokhx"]
 [ext_resource type="PackedScene" uid="uid://dimb2pp3uttji" path="res://game/objects/next_level.tscn" id="5_rvn7g"]
+[ext_resource type="Texture2D" uid="uid://bwua2cmqlqucq" path="res://art/story/end_screen.png" id="6_rvn7g"]
 [ext_resource type="PackedScene" uid="uid://dwa6td3hhjos4" path="res://game/objects/elemental_gift.tscn" id="6_uk5jg"]
 [ext_resource type="Resource" uid="uid://cnj76pfjvufw1" path="res://game/elements/feather.tres" id="7_pkdxq"]
 [ext_resource type="PackedScene" uid="uid://b6rrufgfsmh6r" path="res://game/objects/obstacule.tscn" id="8_6yk8t"]
@@ -67,6 +68,7 @@ position = Vector2(364, 167)
 [node name="NextLevel" parent="Board" unique_id=1621385418 instance=ExtResource("5_rvn7g")]
 position = Vector2(601, 23)
 target_level = "main_menu"
+transition_image = ExtResource("6_rvn7g")
 
 [node name="ElementalGift6" parent="Board" unique_id=2117235392 instance=ExtResource("6_uk5jg")]
 position = Vector2(601, 114)
