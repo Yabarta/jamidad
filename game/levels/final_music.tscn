@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://b3n3gutioidw"]
+
+[ext_resource type="AudioStream" uid="uid://d24u0nxvi06wk" path="res://art/sound/musicafinal.wav" id="1_final"]
+
+[node name="FinalMusic" type="AudioStreamPlayer" unique_id=1739204856]
+stream = ExtResource("1_final")
+volume_db = -22.0

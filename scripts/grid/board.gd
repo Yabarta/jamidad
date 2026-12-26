@@ -4,6 +4,8 @@ extends Node2D
 @export var tile_size: int = 48
 @export var size_in_cells: Vector2i = Vector2i(14, 10)
 
+@export var es_nivel_final: bool = false
+
 @export_group("Colores")
 @export var background_color: Color = Color(0.0, 0.0, 0.0, 0.0)
 @export var grid_line_color: Color = Color(1.0, 1.0, 1.0, 0.08)
@@ -13,14 +15,20 @@ var _objects: Array[GridObject] = []
 
 
 func _ready() -> void:
-	MenuMusic.stop()
-	if not LevelMusic.playing:
-		LevelMusic.play()
+	_poner_musica()
 	for child: Node in get_children():
 		var grid_object: GridObject = child as GridObject
 		if grid_object != null:
 			_register(grid_object)
 	queue_redraw()
+
+func _poner_musica() -> void:
+	var musica: AudioStreamPlayer = FinalMusic if es_nivel_final else LevelMusic
+	for otra: AudioStreamPlayer in [MenuMusic, LevelMusic, FinalMusic]:
+		if otra != musica:
+			otra.stop()
+	if not musica.playing:
+		musica.play()
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("restart"):
