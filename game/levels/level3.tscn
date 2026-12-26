@@ -12,6 +12,7 @@
 [ext_resource type="Resource" uid="uid://buemjnusashhf" path="res://game/elements/electricity.tres" id="9_mhd76"]
 [ext_resource type="PackedScene" uid="uid://byy1dr5rdpxbr" path="res://game/objects/power_platform.tscn" id="10_mhd76"]
 [ext_resource type="PackedScene" uid="uid://b6rrufgfsmh6r" path="res://game/objects/obstacule.tscn" id="11_5ws2y"]
+[ext_resource type="Texture2D" uid="uid://dgn1xm8yclsmg" path="res://art/story/transition34.png" id="12_0tlga"]
 
 [node name="Level3" type="Node2D" unique_id=1160166967]
 
@@ -118,6 +119,7 @@ position = Vector2(30, 118)
 [node name="NextLevel" parent="Board" unique_id=1621385418 instance=ExtResource("6_uwqov")]
 position = Vector2(645, 117)
 target_level = "level4"
+transition_image = ExtResource("12_0tlga")
 
 [node name="PowerPlatform" parent="Board" unique_id=10650625 node_paths=PackedStringArray("fans") instance=ExtResource("10_mhd76")]
 position = Vector2(398, 401)

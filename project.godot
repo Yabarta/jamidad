@@ -21,6 +21,7 @@ MenuMusic="*uid://6nx7wc3ewpn4"
 LevelMusic="*uid://cti7w4ln07xbl"
 FinalMusic="*uid://b3n3gutioidw"
 Sounds="*uid://df8q248d0pf7g"
+LevelTransition="*uid://cof87ooy3lxfa"
 
 [display]
 
