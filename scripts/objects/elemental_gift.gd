@@ -1,7 +1,5 @@
 class_name ElementalGift
 extends GridObject
-## Regalo de Papá Noel con un elemento dentro. Si choca con una madera,
-## la madera se queda con su elemento y el regalo desaparece.
 
 @export var element: ElementEffect
 
