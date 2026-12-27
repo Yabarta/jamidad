@@ -1,6 +1,7 @@
 extends Control
 
 func _ready() -> void:
+	$menuButtons/buttonExit.visible = not OS.has_feature("web")
 	LevelMusic.stop()
 	FinalMusic.stop()
 	if not MenuMusic.playing:

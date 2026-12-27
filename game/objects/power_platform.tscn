@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://g7qk21fhdc6g" path="res://art/mechanics/Platform.png" id="2_pv86s"]
 
 [node name="PowerPlatform" type="Node2D" unique_id=10650625]
+z_index = -1
 script = ExtResource("1_f0rnv")
 blocks_dog = false
 

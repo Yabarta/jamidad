@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://cr1wm6ugd3ex2" path="res://art/mechanics/Felpudo.png" id="3_hb6nw"]
 
 [node name="NextLevel" type="Node2D" unique_id=1621385418]
+z_index = -1
 script = ExtResource("1_y1ebm")
 door_texture = ExtResource("1_1jelx")
 felpudo_texture = ExtResource("3_hb6nw")
