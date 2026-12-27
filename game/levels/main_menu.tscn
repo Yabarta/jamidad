@@ -55,8 +55,22 @@ offset_top = 117.0
 offset_right = 974.0
 offset_bottom = 641.0
 
+[node name="buttonContinue" type="Button" parent="menuButtons" unique_id=989977088]
+custom_minimum_size = Vector2(350, 100)
+custom_maximum_size = Vector2(512, 128)
+layout_mode = 2
+theme_override_constants/line_spacing = 0
+theme_override_fonts/font = ExtResource("3_hhlbe")
+theme_override_font_sizes/font_size = 58
+theme_override_styles/normal = SubResource("StyleBoxTexture_2qo2h")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_hhlbe")
+theme_override_styles/hover = SubResource("StyleBoxTexture_p0v3v")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_qbidb")
+keep_pressed_outside = true
+text = "Continuar"
+
 [node name="buttonPlay" type="Button" parent="menuButtons" unique_id=800114426]
-custom_minimum_size = Vector2(350, 128)
+custom_minimum_size = Vector2(350, 100)
 custom_maximum_size = Vector2(512, 128)
 layout_mode = 2
 theme_override_constants/line_spacing = 0
@@ -70,7 +84,7 @@ keep_pressed_outside = true
 text = "Nueva Partida"
 
 [node name="buttonHowToPlay" type="Button" parent="menuButtons" unique_id=400036234]
-custom_minimum_size = Vector2(350, 128)
+custom_minimum_size = Vector2(350, 100)
 custom_maximum_size = Vector2(512, 128)
 layout_mode = 2
 theme_override_constants/line_spacing = 0
@@ -84,7 +98,7 @@ keep_pressed_outside = true
 text = "Cómo Jugar"
 
 [node name="buttonCredits" type="Button" parent="menuButtons" unique_id=446063995]
-custom_minimum_size = Vector2(350, 128)
+custom_minimum_size = Vector2(350, 100)
 custom_maximum_size = Vector2(512, 128)
 layout_mode = 2
 theme_override_constants/line_spacing = 0
@@ -98,7 +112,7 @@ keep_pressed_outside = true
 text = "Créditos"
 
 [node name="buttonExit" type="Button" parent="menuButtons" unique_id=152843012]
-custom_minimum_size = Vector2(350, 128)
+custom_minimum_size = Vector2(350, 100)
 custom_maximum_size = Vector2(512, 128)
 layout_mode = 2
 theme_override_constants/line_spacing = 0
@@ -112,6 +126,7 @@ keep_pressed_outside = true
 text = "Salir
 "
 
+[connection signal="pressed" from="menuButtons/buttonContinue" to="." method="_on_button_continue_pressed"]
 [connection signal="pressed" from="menuButtons/buttonPlay" to="." method="_on_button_play_pressed"]
 [connection signal="pressed" from="menuButtons/buttonHowToPlay" to="." method="_on_button_how_to_play_pressed"]
 [connection signal="pressed" from="menuButtons/buttonCredits" to="." method="_on_button_credits_pressed"]

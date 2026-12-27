@@ -15,12 +15,16 @@ var _objects: Array[GridObject] = []
 
 
 func _ready() -> void:
+	PauseMenu.enter_level(self)
 	_poner_musica()
 	for child: Node in get_children():
 		var grid_object: GridObject = child as GridObject
 		if grid_object != null:
 			_register(grid_object)
 	queue_redraw()
+
+func _exit_tree() -> void:
+	PauseMenu.leave_level(self)
 
 func _poner_musica() -> void:
 	var musica: AudioStreamPlayer = FinalMusic if es_nivel_final else LevelMusic

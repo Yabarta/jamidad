@@ -1,0 +1,133 @@
+[gd_scene format=3 uid="uid://5p4i45nitn0h"]
+
+[ext_resource type="Texture2D" uid="uid://c5uu8djqf3b0b" path="res://art/menu/bckMenu.png" id="1_5d27k"]
+[ext_resource type="Script" uid="uid://dxobcvl0cnwgg" path="res://scripts/main_menu.gd" id="1_qnvmd"]
+[ext_resource type="FontFile" uid="uid://b0ol0dp16ofem" path="res://Jersey10-Regular.ttf" id="3_hhlbe"]
+[ext_resource type="Texture2D" uid="uid://w6stc23c48aj" path="res://art/buttons/Button.png" id="4_jwl48"]
+[ext_resource type="Texture2D" uid="uid://14jhh2a4r0eu" path="res://art/buttons/HoverButton.png" id="5_m3ghs"]
+[ext_resource type="Texture2D" uid="uid://cy7crkyvkk32e" path="res://art/buttons/PressedButton.png" id="6_36nwh"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2qo2h"]
+content_margin_bottom = 20.0
+texture = ExtResource("4_jwl48")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_hhlbe"]
+texture = ExtResource("6_36nwh")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_p0v3v"]
+content_margin_bottom = 20.0
+texture = ExtResource("5_m3ghs")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_qbidb"]
+content_margin_bottom = 20.0
+texture = ExtResource("6_36nwh")
+
+[node name="MainMenu" type="Control" unique_id=429728181]
+layout_mode = 3
+anchors_preset = 0
+scale = Vector2(0.58479273, 0.7390412)
+script = ExtResource("1_qnvmd")
+
+[node name="background" type="TextureRect" parent="." unique_id=1414041194]
+layout_mode = 0
+offset_right = 1188.0
+offset_bottom = 741.0
+scale = Vector2(0.97, 0.88)
+texture = ExtResource("1_5d27k")
+
+[node name="title" type="Label" parent="." unique_id=1498469969]
+layout_mode = 0
+offset_left = 112.860504
+offset_top = 2.7062092
+offset_right = 1085.8605
+offset_bottom = 140.7062
+theme_override_colors/font_color = Color(0.9423693, 0.47451305, 0.1671676, 1)
+theme_override_colors/font_outline_color = Color(0.27723604, 0.15186527, 0.055810675, 1)
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("3_hhlbe")
+theme_override_font_sizes/font_size = 128
+text = "¡Qué Marrón, Chipirón!"
+
+[node name="menuButtons" type="VBoxContainer" parent="." unique_id=246162410]
+layout_mode = 0
+offset_left = 624.0
+offset_top = 117.0
+offset_right = 974.0
+offset_bottom = 641.0
+
+[node name="buttonContinue" type="Button" parent="menuButtons" unique_id=989977088]
+custom_minimum_size = Vector2(350, 100)
+custom_maximum_size = Vector2(512, 128)
+layout_mode = 2
+theme_override_constants/line_spacing = 0
+theme_override_fonts/font = ExtResource("3_hhlbe")
+theme_override_font_sizes/font_size = 58
+theme_override_styles/normal = SubResource("StyleBoxTexture_2qo2h")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_hhlbe")
+theme_override_styles/hover = SubResource("StyleBoxTexture_p0v3v")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_qbidb")
+keep_pressed_outside = true
+text = "Nueva Partida"
+
+[node name="buttonPlay" type="Button" parent="menuButtons" unique_id=800114426]
+custom_minimum_size = Vector2(350, 100)
+custom_maximum_size = Vector2(512, 128)
+layout_mode = 2
+theme_override_constants/line_spacing = 0
+theme_override_fonts/font = ExtResource("3_hhlbe")
+theme_override_font_sizes/font_size = 58
+theme_override_styles/normal = SubResource("StyleBoxTexture_2qo2h")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_hhlbe")
+theme_override_styles/hover = SubResource("StyleBoxTexture_p0v3v")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_qbidb")
+keep_pressed_outside = true
+text = "Nueva Partida"
+
+[node name="buttonHowToPlay" type="Button" parent="menuButtons" unique_id=400036234]
+custom_minimum_size = Vector2(350, 100)
+custom_maximum_size = Vector2(512, 128)
+layout_mode = 2
+theme_override_constants/line_spacing = 0
+theme_override_fonts/font = ExtResource("3_hhlbe")
+theme_override_font_sizes/font_size = 58
+theme_override_styles/normal = SubResource("StyleBoxTexture_2qo2h")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_hhlbe")
+theme_override_styles/hover = SubResource("StyleBoxTexture_p0v3v")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_qbidb")
+keep_pressed_outside = true
+text = "Cómo Jugar"
+
+[node name="buttonCredits" type="Button" parent="menuButtons" unique_id=446063995]
+custom_minimum_size = Vector2(350, 100)
+custom_maximum_size = Vector2(512, 128)
+layout_mode = 2
+theme_override_constants/line_spacing = 0
+theme_override_fonts/font = ExtResource("3_hhlbe")
+theme_override_font_sizes/font_size = 58
+theme_override_styles/normal = SubResource("StyleBoxTexture_2qo2h")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_hhlbe")
+theme_override_styles/hover = SubResource("StyleBoxTexture_p0v3v")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_qbidb")
+keep_pressed_outside = true
+text = "Créditos"
+
+[node name="buttonExit" type="Button" parent="menuButtons" unique_id=152843012]
+custom_minimum_size = Vector2(350, 100)
+custom_maximum_size = Vector2(512, 128)
+layout_mode = 2
+theme_override_constants/line_spacing = 0
+theme_override_fonts/font = ExtResource("3_hhlbe")
+theme_override_font_sizes/font_size = 58
+theme_override_styles/normal = SubResource("StyleBoxTexture_2qo2h")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_hhlbe")
+theme_override_styles/hover = SubResource("StyleBoxTexture_p0v3v")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_qbidb")
+keep_pressed_outside = true
+text = "Salir
+"
+
+[connection signal="pressed" from="menuButtons/buttonContinue" to="." method="_on_button_continue_pressed"]
+[connection signal="pressed" from="menuButtons/buttonPlay" to="." method="_on_button_play_pressed"]
+[connection signal="pressed" from="menuButtons/buttonHowToPlay" to="." method="_on_button_how_to_play_pressed"]
+[connection signal="pressed" from="menuButtons/buttonCredits" to="." method="_on_button_credits_pressed"]
+[connection signal="pressed" from="menuButtons/buttonExit" to="." method="_on_button_exit_pressed"]
