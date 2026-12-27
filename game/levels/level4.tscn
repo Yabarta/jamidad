@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bnvk4nx00iou1"]
 
 [ext_resource type="Script" uid="uid://hr5ypl4ydvap" path="res://scripts/grid/board.gd" id="1_jypa1"]
-[ext_resource type="Texture2D" uid="uid://7md8gca42a3w" path="res://art/background/Fondo_Prueba.PNG" id="2_c7h4b"]
+[ext_resource type="Texture2D" uid="uid://dvljkun7axv0x" path="res://art/background/Dormitorio.PNG" id="2_c7h4b"]
 [ext_resource type="PackedScene" uid="uid://dnhwtfedrmekf" path="res://game/objects/trap.tscn" id="2_x1038"]
 [ext_resource type="PackedScene" uid="uid://cseid88r8mx7d" path="res://game/dog.tscn" id="3_c7h4b"]
 [ext_resource type="PackedScene" uid="uid://c67v6sk2jnqkv" path="res://game/objects/madera.tscn" id="4_reht2"]
@@ -69,15 +69,19 @@ cell_size = Vector2i(14, 2)
 
 [node name="Obstaculo1" parent="Board" unique_id=199569642 instance=ExtResource("11_s7ov6")]
 position = Vector2(75, 204)
+transparent_in_game = true
 
 [node name="Obstaculo2" parent="Board" unique_id=1307652158 instance=ExtResource("11_s7ov6")]
 position = Vector2(120, 155)
+transparent_in_game = true
 
 [node name="Obstaculo3" parent="Board" unique_id=1077704398 instance=ExtResource("11_s7ov6")]
 position = Vector2(557, 396)
+transparent_in_game = true
 
 [node name="Obstaculo4" parent="Board" unique_id=1339737283 instance=ExtResource("11_s7ov6")]
 position = Vector2(555.5, 446.5)
+transparent_in_game = true
 
 [node name="Madera" parent="Board" unique_id=1454082099 instance=ExtResource("4_reht2")]
 position = Vector2(29, 205)
