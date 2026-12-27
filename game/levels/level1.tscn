@@ -9,7 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://dwa6td3hhjos4" path="res://game/objects/elemental_gift.tscn" id="6_ofauc"]
 [ext_resource type="Resource" uid="uid://cnj76pfjvufw1" path="res://game/elements/feather.tres" id="7_e7nd3"]
 [ext_resource type="PackedScene" uid="uid://b6rrufgfsmh6r" path="res://game/objects/obstacule.tscn" id="9_asq6h"]
-[ext_resource type="Texture2D" uid="uid://8ykd3j3nx830" path="res://art/story/transition12.png" id="10_s721g"]
+[ext_resource type="Texture2D" uid="uid://cpikjfpsc2012" path="res://art/story/transitionMiguel12.jpeg" id="10_s721g"]
 
 [node name="Level1" type="Node2D" unique_id=1160166967]
 

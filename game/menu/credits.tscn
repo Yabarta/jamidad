@@ -40,24 +40,49 @@ offset_bottom = 741.0
 scale = Vector2(0.77466846, 0.886446)
 texture = ExtResource("2_cnsw0")
 
-[node name="instrucciones" type="RichTextLabel" parent="." unique_id=99690936]
-modulate = Color(0, 0, 0, 1)
+[node name="ColorRect" type="ColorRect" parent="." unique_id=653603519]
 layout_mode = 0
-offset_left = 455.16046
-offset_top = 212.58994
-offset_right = 857.16046
-offset_bottom = 275.58994
+offset_left = 36.79441
+offset_top = 44.970943
+offset_right = 76.7944
+offset_bottom = 84.97095
+scale = Vector2(20.62411, 10.807031)
+color = Color(0, 0, 0, 0.8117647)
+
+[node name="instrucciones" type="RichTextLabel" parent="." unique_id=99690936]
+layout_mode = 0
+offset_left = 38.157166
+offset_top = 55.872993
+offset_right = 854.43494
+offset_bottom = 478.32736
+theme_override_colors/default_color = Color(0.8890153, 0.47180957, 0.23075205, 1)
+theme_override_colors/font_outline_color = Color(0.42348602, 0.1992602, 0.031713594, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/normal_font = ExtResource("3_yi5i7")
 theme_override_font_sizes/normal_font_size = 32
-text = "Aquí irán los créditos."
+text = "¡QUÉ MARRÓN CHIPIRÓN!
+
+UN JUEGO HECHO POR 
+MIGUEL CUESTA SÁNCHEZ
+DAVID LOZANO ACOSTA
+DIEGO VICENTE CÁMARA
+NURIA
+PABLO PÉREZ SORNI
+
+AGRADECIMIENTOS A LA PÁGINA DE FREESOUND POR LOS EFECTOS DE SONIDO
+TODO EL ARTE, CÓDIGO Y MÚSCIA DEL JUEGO ESTÁ HECHO A MANO
+
+MUCHAS GRACIAS POR JUGAR
+"
 scroll_active = false
 horizontal_alignment = 1
 
 [node name="buttonContainer" type="VBoxContainer" parent="." unique_id=468263871]
 layout_mode = 0
-offset_left = 464.69977
-offset_top = 511.03354
-offset_right = 814.69977
-offset_bottom = 639.03357
+offset_left = 279.36496
+offset_top = 485.14114
+offset_right = 629.365
+offset_bottom = 613.14124
 
 [node name="buttonMenu" type="Button" parent="buttonContainer" unique_id=665232428]
 custom_minimum_size = Vector2(350, 128)
