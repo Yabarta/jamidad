@@ -9,7 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://dwa6td3hhjos4" path="res://game/objects/elemental_gift.tscn" id="7_1qvhl"]
 [ext_resource type="Resource" uid="uid://buemjnusashhf" path="res://game/elements/electricity.tres" id="9_5sfb6"]
 [ext_resource type="PackedScene" uid="uid://byy1dr5rdpxbr" path="res://game/objects/power_platform.tscn" id="10_x8qg0"]
-[ext_resource type="Texture2D" uid="uid://cnqilgn0bd4f5" path="res://art/story/transicion56.png" id="10_xw76v"]
+[ext_resource type="Texture2D" uid="uid://cwayl0x05dtny" path="res://art/story/transitionMiguel56.png" id="10_xw76v"]
 [ext_resource type="PackedScene" uid="uid://b6rrufgfsmh6r" path="res://game/objects/obstacule.tscn" id="11_ojdxq"]
 
 [node name="Level5" type="Node2D" unique_id=1160166967]

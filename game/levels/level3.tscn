@@ -12,7 +12,7 @@
 [ext_resource type="Resource" uid="uid://buemjnusashhf" path="res://game/elements/electricity.tres" id="9_mhd76"]
 [ext_resource type="PackedScene" uid="uid://byy1dr5rdpxbr" path="res://game/objects/power_platform.tscn" id="10_mhd76"]
 [ext_resource type="PackedScene" uid="uid://b6rrufgfsmh6r" path="res://game/objects/obstacule.tscn" id="11_5ws2y"]
-[ext_resource type="Texture2D" uid="uid://dgn1xm8yclsmg" path="res://art/story/transition34.png" id="12_0tlga"]
+[ext_resource type="Texture2D" uid="uid://c5l25cxlclq7h" path="res://art/story/transitionMiguel34.jpeg" id="12_0tlga"]
 
 [node name="Level3" type="Node2D" unique_id=1160166967]
 
