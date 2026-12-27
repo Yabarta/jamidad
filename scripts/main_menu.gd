@@ -14,7 +14,7 @@ func _on_button_continue_pressed() -> void:
 
 func _on_button_play_pressed() -> void:
 	MenuMusic.stop()
-	get_tree().change_scene_to_file("res://game/levels/level1.tscn")
+	get_tree().change_scene_to_file("res://game/levels/levelFinal.tscn")
 
 
 func _on_button_how_to_play_pressed() -> void:
