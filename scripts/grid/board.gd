@@ -35,7 +35,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		_reiniciar()
 
 func _reiniciar() -> void:
-	if Transition.en_curso:
+	if Transition.en_curso or LevelTransition._waiting_for_input:
 		return
 	process_mode = Node.PROCESS_MODE_DISABLED
 	Transition.reiniciar_nivel()
