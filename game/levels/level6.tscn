@@ -8,8 +8,8 @@
 [ext_resource type="PackedScene" uid="uid://dimb2pp3uttji" path="res://game/objects/next_level.tscn" id="5_8p5x7"]
 [ext_resource type="PackedScene" uid="uid://dwa6td3hhjos4" path="res://game/objects/elemental_gift.tscn" id="7_o7ggp"]
 [ext_resource type="Resource" uid="uid://cnj76pfjvufw1" path="res://game/elements/feather.tres" id="8_s7wi6"]
-[ext_resource type="Texture2D" uid="uid://0w3v5rd8tspy" path="res://art/story/transicion67.png" id="9_s7wi6"]
 [ext_resource type="PackedScene" uid="uid://b6rrufgfsmh6r" path="res://game/objects/obstacule.tscn" id="10_0kqki"]
+[ext_resource type="Texture2D" uid="uid://dna6tplkmu1ym" path="res://art/story/transitionMIguel8.png" id="10_ld6cr"]
 
 [node name="Level6" type="Node2D" unique_id=1160166967]
 
@@ -141,4 +141,4 @@ position = Vector2(169, 456)
 [node name="NextLevel" parent="Board" unique_id=1621385418 instance=ExtResource("5_8p5x7")]
 position = Vector2(262, 266)
 target_level = "levelFinal"
-transition_image = ExtResource("9_s7wi6")
+transition_image = ExtResource("10_ld6cr")

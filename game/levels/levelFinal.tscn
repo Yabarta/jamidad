@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://hr5ypl4ydvap" path="res://scripts/grid/board.gd" id="1_5m6hh"]
 [ext_resource type="PackedScene" uid="uid://dnhwtfedrmekf" path="res://game/objects/trap.tscn" id="2_sbndy"]
+[ext_resource type="Texture2D" uid="uid://dpmi57hhikfgk" path="res://art/background/Sótano.PNG" id="2_uk5jg"]
 [ext_resource type="PackedScene" uid="uid://cseid88r8mx7d" path="res://game/dog.tscn" id="3_meyac"]
 [ext_resource type="PackedScene" uid="uid://c67v6sk2jnqkv" path="res://game/objects/madera.tscn" id="4_eokhx"]
 [ext_resource type="PackedScene" uid="uid://dimb2pp3uttji" path="res://game/objects/next_level.tscn" id="5_rvn7g"]
@@ -23,7 +24,8 @@ es_nivel_final = true
 [node name="Background" type="Sprite2D" parent="Board" unique_id=1749452127]
 z_index = -1
 position = Vector2(335.5, 240.99998)
-scale = Vector2(1.0029674, 1.0020746)
+scale = Vector2(0.34126994, 0.34192187)
+texture = ExtResource("2_uk5jg")
 
 [node name="Trap2" parent="Board" unique_id=61249438 instance=ExtResource("2_sbndy")]
 position = Vector2(611, 458)
