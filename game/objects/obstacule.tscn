@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b6rrufgfsmh6r"]
 
 [ext_resource type="Script" uid="uid://st2t7823hboi" path="res://scripts/grid/grid_object.gd" id="1_8fy0u"]
-[ext_resource type="Texture2D" uid="uid://bdsvx8amjfnkx" path="res://art/mechanics/obstacle.png" id="2_o5dlb"]
+[ext_resource type="Texture2D" uid="uid://ctton5v2sjhxv" path="res://art/mechanics/metalBox.png" id="2_o5dlb"]
 
 [node name="Obstaculo" type="Node2D" unique_id=1077704398]
 script = ExtResource("1_8fy0u")

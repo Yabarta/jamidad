@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bs0wximcgddo8"]
 
 [ext_resource type="Script" uid="uid://hr5ypl4ydvap" path="res://scripts/grid/board.gd" id="1_ngbdh"]
+[ext_resource type="Texture2D" uid="uid://cepwadv1cxa2q" path="res://art/background/Cocina.PNG" id="2_0tlga"]
 [ext_resource type="PackedScene" uid="uid://dnhwtfedrmekf" path="res://game/objects/trap.tscn" id="2_mddrn"]
-[ext_resource type="Texture2D" uid="uid://7md8gca42a3w" path="res://art/background/Fondo_Prueba.PNG" id="2_pb0gm"]
 [ext_resource type="PackedScene" uid="uid://cseid88r8mx7d" path="res://game/dog.tscn" id="3_uwqov"]
 [ext_resource type="PackedScene" uid="uid://c67v6sk2jnqkv" path="res://game/objects/madera.tscn" id="4_er7us"]
 [ext_resource type="PackedScene" uid="uid://du00k52o1qu07" path="res://game/objects/fan.tscn" id="5_gbr52"]
@@ -20,11 +20,11 @@
 position = Vector2(0.5, 0.5)
 script = ExtResource("1_ngbdh")
 
-[node name="Sprite2D" type="Sprite2D" parent="Board" unique_id=1757171941]
+[node name="Background" type="Sprite2D" parent="Board" unique_id=1757171941]
 z_index = -1
 position = Vector2(336.23175, 239.83263)
 scale = Vector2(0.33471933, 0.3347193)
-texture = ExtResource("2_pb0gm")
+texture = ExtResource("2_0tlga")
 
 [node name="Trap" parent="Board" unique_id=85332938 instance=ExtResource("2_mddrn")]
 position = Vector2(79, 111)
@@ -121,7 +121,7 @@ position = Vector2(646, 164)
 position = Vector2(30, 118)
 
 [node name="NextLevel" parent="Board" unique_id=1621385418 instance=ExtResource("6_uwqov")]
-position = Vector2(645, 117)
+position = Vector2(646.5, 110.5)
 target_level = "level4"
 is_felpudo = true
 transition_image = ExtResource("12_0tlga")
@@ -133,3 +133,6 @@ fans = [NodePath("../Fan2"), NodePath("../Fan3")]
 [node name="PowerPlatform1" parent="Board" unique_id=1098154703 node_paths=PackedStringArray("fans") instance=ExtResource("10_mhd76")]
 position = Vector2(551, 114)
 fans = [NodePath("../Fan"), NodePath("../Fan1")]
+
+[node name="Obstaculo2" parent="Board" unique_id=654229776 instance=ExtResource("11_5ws2y")]
+position = Vector2(122.5, 111.5)

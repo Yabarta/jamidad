@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://hr5ypl4ydvap" path="res://scripts/grid/board.gd" id="1_xw76v"]
 [ext_resource type="PackedScene" uid="uid://dnhwtfedrmekf" path="res://game/objects/trap.tscn" id="2_eqdr1"]
+[ext_resource type="Texture2D" uid="uid://7md8gca42a3w" path="res://art/background/Fondo_Prueba.PNG" id="2_pdcfp"]
 [ext_resource type="PackedScene" uid="uid://cseid88r8mx7d" path="res://game/dog.tscn" id="3_pdcfp"]
 [ext_resource type="PackedScene" uid="uid://c67v6sk2jnqkv" path="res://game/objects/madera.tscn" id="4_cou5d"]
 [ext_resource type="PackedScene" uid="uid://dimb2pp3uttji" path="res://game/objects/next_level.tscn" id="5_cj2t8"]
@@ -17,6 +18,12 @@
 [node name="Board" type="Node2D" parent="." unique_id=1901754042]
 position = Vector2(0.5, 0.5)
 script = ExtResource("1_xw76v")
+
+[node name="Background" type="Sprite2D" parent="Board" unique_id=587457814]
+z_index = -1
+position = Vector2(336.23175, 239.83263)
+scale = Vector2(0.33471933, 0.3347193)
+texture = ExtResource("2_pdcfp")
 
 [node name="Trap" parent="Board" unique_id=61249438 instance=ExtResource("2_eqdr1")]
 position = Vector2(117, 220)

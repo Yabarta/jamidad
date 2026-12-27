@@ -1,0 +1,160 @@
+[gd_scene format=3 uid="uid://bhqcn3qla6get"]
+
+[ext_resource type="Script" uid="uid://hr5ypl4ydvap" path="res://scripts/grid/board.gd" id="1_ljqlx"]
+[ext_resource type="PackedScene" uid="uid://dnhwtfedrmekf" path="res://game/objects/trap.tscn" id="2_4dxr1"]
+[ext_resource type="PackedScene" uid="uid://cseid88r8mx7d" path="res://game/dog.tscn" id="3_ix2gx"]
+[ext_resource type="PackedScene" uid="uid://c67v6sk2jnqkv" path="res://game/objects/madera.tscn" id="4_a44mj"]
+[ext_resource type="PackedScene" uid="uid://dimb2pp3uttji" path="res://game/objects/next_level.tscn" id="5_pb2ha"]
+[ext_resource type="Texture2D" uid="uid://bwua2cmqlqucq" path="res://art/story/end_screen.png" id="6_04w2d"]
+[ext_resource type="PackedScene" uid="uid://dwa6td3hhjos4" path="res://game/objects/elemental_gift.tscn" id="7_3vls6"]
+[ext_resource type="Resource" uid="uid://cnj76pfjvufw1" path="res://game/elements/feather.tres" id="8_6224n"]
+[ext_resource type="PackedScene" uid="uid://b6rrufgfsmh6r" path="res://game/objects/obstacule.tscn" id="9_pr3wo"]
+[ext_resource type="PackedScene" uid="uid://du00k52o1qu07" path="res://game/objects/fan.tscn" id="10_onqtn"]
+[ext_resource type="Resource" uid="uid://buemjnusashhf" path="res://game/elements/electricity.tres" id="11_w1si8"]
+[ext_resource type="PackedScene" uid="uid://byy1dr5rdpxbr" path="res://game/objects/power_platform.tscn" id="12_kfa1o"]
+
+[node name="Level3" type="Node2D" unique_id=1160166967]
+
+[node name="Board" type="Node2D" parent="." unique_id=1901754042]
+position = Vector2(0.5, 0.5)
+script = ExtResource("1_ljqlx")
+es_nivel_final = true
+
+[node name="Trap2" parent="Board" unique_id=61249438 instance=ExtResource("2_4dxr1")]
+position = Vector2(611, 458)
+
+[node name="Trap3" parent="Board" unique_id=1166608957 instance=ExtResource("2_4dxr1")]
+position = Vector2(372, 217)
+
+[node name="Trap4" parent="Board" unique_id=831136971 instance=ExtResource("2_4dxr1")]
+position = Vector2(32, 309)
+
+[node name="dog" parent="Board" unique_id=1683186150 instance=ExtResource("3_ix2gx")]
+position = Vector2(327, 264)
+
+[node name="Madera6" parent="Board" unique_id=1258756105 instance=ExtResource("4_a44mj")]
+position = Vector2(33, 356)
+
+[node name="Madera7" parent="Board" unique_id=78795967 instance=ExtResource("4_a44mj")]
+position = Vector2(325, 213)
+
+[node name="Madera9" parent="Board" unique_id=1454082099 instance=ExtResource("4_a44mj")]
+position = Vector2(32, 214)
+
+[node name="Madera10" parent="Board" unique_id=881082684 instance=ExtResource("4_a44mj")]
+position = Vector2(128, 170)
+
+[node name="Madera12" parent="Board" unique_id=631048561 instance=ExtResource("4_a44mj")]
+position = Vector2(173, 122)
+
+[node name="Madera16" parent="Board" unique_id=480155598 instance=ExtResource("4_a44mj")]
+position = Vector2(279, 262)
+
+[node name="Madera17" parent="Board" unique_id=1697140117 instance=ExtResource("4_a44mj")]
+position = Vector2(606, 168)
+
+[node name="Madera18" parent="Board" unique_id=1678230990 instance=ExtResource("4_a44mj")]
+position = Vector2(328, 310)
+
+[node name="Madera20" parent="Board" unique_id=1405724893 instance=ExtResource("4_a44mj")]
+position = Vector2(381, 405)
+
+[node name="Madera21" parent="Board" unique_id=1831022386 instance=ExtResource("4_a44mj")]
+position = Vector2(127, 215)
+
+[node name="Madera19" parent="Board" unique_id=661437213 instance=ExtResource("4_a44mj")]
+position = Vector2(372, 264)
+
+[node name="NextLevel" parent="Board" unique_id=1621385418 instance=ExtResource("5_pb2ha")]
+position = Vector2(609, 120)
+target_level = "main_menu"
+transition_image = ExtResource("6_04w2d")
+
+[node name="ElementalGift6" parent="Board" unique_id=2117235392 instance=ExtResource("7_3vls6")]
+position = Vector2(609, 211)
+element = ExtResource("8_6224n")
+
+[node name="Obstaculo5" parent="Board" unique_id=1237935821 instance=ExtResource("9_pr3wo")]
+position = Vector2(654, 122)
+cell_size = Vector2i(1, 3)
+
+[node name="Obstaculo16" parent="Board" unique_id=25134624 instance=ExtResource("9_pr3wo")]
+position = Vector2(24, 22)
+cell_size = Vector2i(14, 2)
+
+[node name="Obstaculo14" parent="Board" unique_id=1508806022 instance=ExtResource("9_pr3wo")]
+position = Vector2(563, 122)
+cell_size = Vector2i(1, 4)
+
+[node name="Obstaculo7" parent="Board" unique_id=1180709051 instance=ExtResource("9_pr3wo")]
+position = Vector2(31, 169)
+
+[node name="Obstaculo11" parent="Board" unique_id=556416815 instance=ExtResource("9_pr3wo")]
+position = Vector2(173, 166)
+
+[node name="Obstaculo13" parent="Board" unique_id=1320060917 instance=ExtResource("9_pr3wo")]
+position = Vector2(79, 354)
+
+[node name="Obstaculo12" parent="Board" unique_id=2105990130 instance=ExtResource("9_pr3wo")]
+position = Vector2(218, 122)
+
+[node name="Obstaculo2" parent="Board" unique_id=1886079837 instance=ExtResource("9_pr3wo")]
+position = Vector2(236, 309)
+cell_size = Vector2i(1, 4)
+
+[node name="Fan" parent="Board" unique_id=595711745 instance=ExtResource("10_onqtn")]
+position = Vector2(557, 262)
+start_cell = Vector2i(11, 5)
+range_cells = 3
+
+[node name="Fan2" parent="Board" unique_id=1048207781 instance=ExtResource("10_onqtn")]
+position = Vector2(655, 413)
+start_cell = Vector2i(13, 8)
+wind_dir = Vector2i(-1, 0)
+range_cells = 3
+
+[node name="Fan3" parent="Board" unique_id=481243282 instance=ExtResource("10_onqtn")]
+position = Vector2(560, 372)
+start_cell = Vector2i(11, 7)
+range_cells = 3
+
+[node name="Fan4" parent="Board" unique_id=1437176763 instance=ExtResource("10_onqtn")]
+position = Vector2(651, 319)
+start_cell = Vector2i(13, 6)
+wind_dir = Vector2i(-1, 0)
+range_cells = 3
+
+[node name="ElementalGift" parent="Board" unique_id=303448605 instance=ExtResource("7_3vls6")]
+position = Vector2(507, 169)
+element = ExtResource("11_w1si8")
+
+[node name="ElementalGift2" parent="Board" unique_id=2443220 instance=ExtResource("7_3vls6")]
+position = Vector2(126, 268)
+element = ExtResource("11_w1si8")
+
+[node name="ElementalGift3" parent="Board" unique_id=1242214581 instance=ExtResource("7_3vls6")]
+position = Vector2(328, 409)
+element = ExtResource("11_w1si8")
+
+[node name="ElementalGift4" parent="Board" unique_id=1379500525 instance=ExtResource("7_3vls6")]
+position = Vector2(321, 171)
+element = ExtResource("11_w1si8")
+
+[node name="ElementalGift5" parent="Board" unique_id=1539321593 instance=ExtResource("7_3vls6")]
+position = Vector2(82, 404)
+
+[node name="PowerPlatform" parent="Board" unique_id=10650625 node_paths=PackedStringArray("fans") instance=ExtResource("12_kfa1o")]
+position = Vector2(33, 124)
+fans = [NodePath("../Fan")]
+
+[node name="PowerPlatform2" parent="Board" unique_id=366806158 node_paths=PackedStringArray("fans") instance=ExtResource("12_kfa1o")]
+position = Vector2(608, 323)
+fans = [NodePath("../Fan2")]
+
+[node name="PowerPlatform3" parent="Board" unique_id=609562206 node_paths=PackedStringArray("fans") instance=ExtResource("12_kfa1o")]
+position = Vector2(128, 406)
+fans = [NodePath("../Fan3")]
+
+[node name="PowerPlatform4" parent="Board" unique_id=2057255675 node_paths=PackedStringArray("fans") instance=ExtResource("12_kfa1o")]
+position = Vector2(128, 447)
+fans = [NodePath("../Fan4")]
