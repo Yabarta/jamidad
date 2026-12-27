@@ -40,37 +40,29 @@ cell_size = Vector2i(14, 2)
 
 [node name="Obstaculo1" parent="Board" unique_id=1237935821 instance=ExtResource("10_0kqki")]
 position = Vector2(27, 363)
-transparent_in_game = true
 
 [node name="Obstaculo2" parent="Board" unique_id=1508806022 instance=ExtResource("10_0kqki")]
 position = Vector2(75, 274)
-transparent_in_game = true
 
 [node name="Obstaculo3" parent="Board" unique_id=966932389 instance=ExtResource("10_0kqki")]
 position = Vector2(121, 318)
-transparent_in_game = true
 cell_size = Vector2i(1, 2)
 
 [node name="Obstaculo4" parent="Board" unique_id=1867904218 instance=ExtResource("10_0kqki")]
 position = Vector2(217, 271)
-transparent_in_game = true
 
 [node name="Obstaculo5" parent="Board" unique_id=1334863175 instance=ExtResource("10_0kqki")]
 position = Vector2(262, 312)
-transparent_in_game = true
 cell_size = Vector2i(3, 1)
 
 [node name="Obstaculo6" parent="Board" unique_id=1180709051 instance=ExtResource("10_0kqki")]
 position = Vector2(306, 269)
-transparent_in_game = true
 
 [node name="Obstaculo7" parent="Board" unique_id=1886079837 instance=ExtResource("10_0kqki")]
 position = Vector2(309, 125)
-transparent_in_game = true
 
 [node name="Obstaculo8" parent="Board" unique_id=556416815 instance=ExtResource("10_0kqki")]
 position = Vector2(443, 408)
-transparent_in_game = true
 
 [node name="Madera" parent="Board" unique_id=1678230990 instance=ExtResource("4_emtb7")]
 position = Vector2(28, 314)

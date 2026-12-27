@@ -81,38 +81,30 @@ element = ExtResource("7_pkdxq")
 
 [node name="Obstaculo5" parent="Board" unique_id=1237935821 instance=ExtResource("8_6yk8t")]
 position = Vector2(654, 122)
-transparent_in_game = true
 cell_size = Vector2i(1, 3)
 
 [node name="Obstaculo16" parent="Board" unique_id=25134624 instance=ExtResource("8_6yk8t")]
 position = Vector2(24, 22)
-transparent_in_game = true
 cell_size = Vector2i(14, 2)
 
 [node name="Obstaculo14" parent="Board" unique_id=1508806022 instance=ExtResource("8_6yk8t")]
 position = Vector2(563, 122)
-transparent_in_game = true
 cell_size = Vector2i(1, 4)
 
 [node name="Obstaculo7" parent="Board" unique_id=1180709051 instance=ExtResource("8_6yk8t")]
 position = Vector2(31, 169)
-transparent_in_game = true
 
 [node name="Obstaculo11" parent="Board" unique_id=556416815 instance=ExtResource("8_6yk8t")]
 position = Vector2(173, 166)
-transparent_in_game = true
 
 [node name="Obstaculo13" parent="Board" unique_id=1320060917 instance=ExtResource("8_6yk8t")]
 position = Vector2(79, 354)
-transparent_in_game = true
 
 [node name="Obstaculo12" parent="Board" unique_id=2105990130 instance=ExtResource("8_6yk8t")]
 position = Vector2(218, 122)
-transparent_in_game = true
 
 [node name="Obstaculo2" parent="Board" unique_id=1886079837 instance=ExtResource("8_6yk8t")]
 position = Vector2(236, 309)
-transparent_in_game = true
 cell_size = Vector2i(1, 4)
 
 [node name="Fan" parent="Board" unique_id=595711745 instance=ExtResource("9_sbndy")]

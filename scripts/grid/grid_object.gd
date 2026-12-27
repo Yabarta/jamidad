@@ -39,17 +39,14 @@ func _apply_visual_size() -> void:
 	scale = Vector2.ONE
 	sprite.centered = false
 	sprite.position = Vector2.ZERO
-	var target_px := Vector2(cell_size) * float(get_tile_size())
-	var tex_px := Vector2.ZERO
-	if sprite.region_enabled:
-		tex_px = sprite.region_rect.size
-	elif sprite.texture != null:
-		tex_px = sprite.texture.get_size()
-
-	if tex_px.x > 0.0 and tex_px.y > 0.0:
-		sprite.scale = target_px / tex_px
-	else:
+	if sprite.texture == null:
 		sprite.scale = Vector2(cell_size)
+		return
+	var tex_px := sprite.texture.get_size()
+	sprite.texture_repeat = CanvasItem.TEXTURE_REPEAT_ENABLED
+	sprite.region_enabled = true
+	sprite.region_rect = Rect2(Vector2.ZERO, tex_px * Vector2(cell_size))
+	sprite.scale = Vector2.ONE * float(get_tile_size()) / tex_px
 
 func _find_sprite() -> Sprite2D:
 	for child: Node in get_children():
