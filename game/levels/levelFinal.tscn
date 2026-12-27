@@ -12,6 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://du00k52o1qu07" path="res://game/objects/fan.tscn" id="9_sbndy"]
 [ext_resource type="Resource" uid="uid://buemjnusashhf" path="res://game/elements/electricity.tres" id="10_eokhx"]
 [ext_resource type="PackedScene" uid="uid://byy1dr5rdpxbr" path="res://game/objects/power_platform.tscn" id="11_rvn7g"]
+[ext_resource type="Texture2D" uid="uid://ctton5v2sjhxv" path="res://art/mechanics/metalBox.png" id="13_uk5jg"]
 
 [node name="Level3" type="Node2D" unique_id=1160166967]
 
@@ -111,7 +112,7 @@ position = Vector2(218, 122)
 transparent_in_game = true
 
 [node name="Obstaculo2" parent="Board" unique_id=1886079837 instance=ExtResource("8_6yk8t")]
-position = Vector2(236, 309)
+position = Vector2(231.5, 310.5)
 transparent_in_game = true
 cell_size = Vector2i(1, 4)
 
@@ -171,3 +172,59 @@ fans = [NodePath("../Fan3")]
 [node name="PowerPlatform4" parent="Board" unique_id=2057255675 node_paths=PackedStringArray("fans") instance=ExtResource("11_rvn7g")]
 position = Vector2(128, 447)
 fans = [NodePath("../Fan4")]
+
+[node name="obstaculos2D" type="Sprite2D" parent="Board" unique_id=1971299753]
+position = Vector2(215.5, 122.5)
+texture = ExtResource("13_uk5jg")
+
+[node name="obstaculos2D2" type="Sprite2D" parent="Board" unique_id=2122082607]
+position = Vector2(169.5, 168.5)
+texture = ExtResource("13_uk5jg")
+
+[node name="obstaculos2D4" type="Sprite2D" parent="Board" unique_id=636959944]
+position = Vector2(23.5, 169.5)
+texture = ExtResource("13_uk5jg")
+
+[node name="obstaculos2D5" type="Sprite2D" parent="Board" unique_id=1226833935]
+position = Vector2(77.5, 357.5)
+texture = ExtResource("13_uk5jg")
+
+[node name="obstaculos2D6" type="Sprite2D" parent="Board" unique_id=778314123]
+position = Vector2(218.5, 310.5)
+texture = ExtResource("13_uk5jg")
+
+[node name="obstaculos2D7" type="Sprite2D" parent="Board" unique_id=2028965871]
+position = Vector2(218.5, 359.5)
+texture = ExtResource("13_uk5jg")
+
+[node name="obstaculos2D8" type="Sprite2D" parent="Board" unique_id=804906563]
+position = Vector2(218.5, 409.5)
+texture = ExtResource("13_uk5jg")
+
+[node name="obstaculos2D9" type="Sprite2D" parent="Board" unique_id=787391958]
+position = Vector2(218.5, 458.5)
+texture = ExtResource("13_uk5jg")
+
+[node name="obstaculos2D10" type="Sprite2D" parent="Board" unique_id=1042106035]
+position = Vector2(554.5, 170.5)
+texture = ExtResource("13_uk5jg")
+
+[node name="obstaculos2D11" type="Sprite2D" parent="Board" unique_id=1967696436]
+position = Vector2(553.5, 217.5)
+texture = ExtResource("13_uk5jg")
+
+[node name="obstaculos2D12" type="Sprite2D" parent="Board" unique_id=864682464]
+position = Vector2(649.5, 168.5)
+texture = ExtResource("13_uk5jg")
+
+[node name="obstaculos2D13" type="Sprite2D" parent="Board" unique_id=506527853]
+position = Vector2(649.5, 216.5)
+texture = ExtResource("13_uk5jg")
+
+[node name="obstaculos2D14" type="Sprite2D" parent="Board" unique_id=157950777]
+position = Vector2(650.5, 120.5)
+texture = ExtResource("13_uk5jg")
+
+[node name="obstaculos2D15" type="Sprite2D" parent="Board" unique_id=371273143]
+position = Vector2(555.5, 122.5)
+texture = ExtResource("13_uk5jg")
